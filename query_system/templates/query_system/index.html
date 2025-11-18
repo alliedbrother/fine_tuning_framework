@@ -1,0 +1,1354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Self Fine-tuning LLM Platform</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, 'Times New Roman', serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background-color: #f8f9fa;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #e9ecef;
+        }
+
+        .header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            color: #2c3e50;
+            font-weight: normal;
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            color: #6c757d;
+            font-style: italic;
+        }
+
+        .nav-links {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .nav-links a {
+            color: #495057;
+            text-decoration: none;
+            padding: 12px 24px;
+            margin: 0 8px;
+            border: 2px solid #dee2e6;
+            border-radius: 4px;
+            transition: all 0.2s ease;
+            display: inline-block;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            border-color: #6c757d;
+            color: #2c3e50;
+        }
+
+        .nav-links a.active {
+            background-color: #2c3e50;
+            color: white;
+            border-color: #2c3e50;
+        }
+
+        .system-status-section {
+            margin-bottom: 30px;
+            background: white;
+            border: 1px solid #dee2e6;
+            border-radius: 4px;
+            padding: 30px;
+        }
+
+        .main-content {
+            display: block;
+            margin-bottom: 30px;
+        }
+
+        .query-section {
+            background: white;
+            border: 1px solid #ddd;
+            padding: 30px;
+        }
+
+        .stats-section {
+            background: white;
+            border: 1px solid #ddd;
+            padding: 30px;
+        }
+
+        .query-form {
+            margin-bottom: 30px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 30px;
+        }
+
+        .query-form h2 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+            font-weight: normal;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #555;
+        }
+
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+            resize: vertical;
+            min-height: 100px;
+            font-family: inherit;
+        }
+
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #2c3e50;
+        }
+
+        .btn {
+            background: #2c3e50;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn:hover {
+            background: #34495e;
+        }
+
+        .model-selector {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: Georgia, 'Times New Roman', serif;
+            font-size: 0.9rem;
+            margin-bottom: 8px;
+        }
+
+        .model-selector:focus {
+            outline: none;
+            border-color: #2c3e50;
+            box-shadow: 0 0 5px rgba(44, 62, 80, 0.2);
+        }
+
+        .model-info {
+            background: #f8f9fa;
+            border: 1px solid #e9ecef;
+            border-radius: 4px;
+            padding: 8px 12px;
+            margin-top: 5px;
+            font-size: 0.85rem;
+            color: #6c757d;
+            min-height: 20px;
+        }
+
+        .model-info.active {
+            background: #e3f2fd;
+            border-color: #bbdefb;
+            color: #1976d2;
+        }
+
+        .btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .current-answer {
+            margin-top: 30px;
+            padding: 25px;
+            background: #fafafa;
+            border: 1px solid #ddd;
+            border-left: 4px solid #2c3e50;
+        }
+
+        .current-answer h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+            font-weight: normal;
+        }
+
+        .current-question {
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #444;
+            font-style: italic;
+        }
+
+        .current-response {
+            background: white;
+            padding: 20px;
+            border: 1px solid #ddd;
+            white-space: pre-wrap;
+            line-height: 1.8;
+            font-family: inherit;
+        }
+
+        .answer-meta {
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .confidence-badge {
+            padding: 4px 10px;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            border: 1px solid;
+        }
+
+        .confidence-high {
+            background: #d4edda;
+            color: #155724;
+            border-color: #c3e6cb;
+        }
+
+        .confidence-medium {
+            background: #fff3cd;
+            color: #856404;
+            border-color: #ffeaa7;
+        }
+
+        .confidence-low {
+            background: #f8d7da;
+            color: #721c24;
+            border-color: #f5c6cb;
+        }
+
+        .stats-section .stats-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+
+
+        .stat-card {
+            background: #fafafa;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #2c3e50;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: #666;
+            margin-top: 5px;
+        }
+
+        .section-title {
+            color: #2c3e50;
+            margin-bottom: 20px;
+            font-size: 1.3rem;
+            font-weight: normal;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .system-status {
+            font-size: 0.9rem;
+            color: #666;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .system-status .status-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            padding: 8px 12px;
+            background: #f8f9fa;
+            border: 1px solid #e9ecef;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+
+        .system-status .status-item i {
+            color: #2c3e50;
+        }
+
+        .system-status .status-loaded {
+            color: #28a745;
+            border-color: #c3e6cb;
+            background: #d4edda;
+        }
+
+        .system-status .status-available {
+            color: #007bff;
+            border-color: #b3d7ff;
+            background: #d1ecf1;
+        }
+
+        .actions-section {
+            margin-top: 30px;
+        }
+
+        .actions-section .btn {
+            display: block;
+            width: 100%;
+            margin-bottom: 10px;
+            text-decoration: none;
+            text-align: center;
+            color: #495057;
+            padding: 12px 24px;
+            border: 2px solid #dee2e6;
+            border-radius: 4px;
+            transition: all 0.2s ease;
+            font-weight: 500;
+            background: white;
+        }
+
+
+        .system-status-section h3 {
+            margin-bottom: 15px;
+        }
+
+        .stat-item {
+            background: white;
+            padding: 20px 15px;
+            border: 1px solid #e9ecef;
+            border-radius: 4px;
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+
+        .stat-label {
+            font-size: 0.85rem;
+            color: #6c757d;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .loading-spinner {
+            display: inline-block;
+            width: 16px;
+            height: 16px;
+            border: 2px solid #f3f3f3;
+            border-top: 2px solid #2c3e50;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-right: 8px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .recent-queries {
+            margin-top: 30px;
+        }
+
+        .queries-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .queries-filters {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .filter-btn {
+            padding: 6px 12px;
+            border: 1px solid #dee2e6;
+            background: white;
+            color: #495057;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .filter-btn:hover {
+            background: #e9ecef;
+        }
+
+        .filter-btn.active {
+            background: #2c3e50;
+            color: white;
+            border-color: #2c3e50;
+        }
+
+        .query-item {
+            background: white;
+            padding: 20px;
+            margin-bottom: 15px;
+            border: 1px solid #dee2e6;
+            border-radius: 6px;
+            transition: all 0.2s ease;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .query-item:hover {
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            border-color: #2c3e50;
+            transform: translateY(-2px);
+        }
+
+        .query-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 12px;
+        }
+
+        .query-question {
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 8px;
+            font-size: 1rem;
+            line-height: 1.4;
+            flex: 1;
+        }
+
+        .query-actions {
+            display: flex;
+            gap: 8px;
+            opacity: 0;
+            transition: opacity 0.2s ease;
+        }
+
+        .query-item:hover .query-actions {
+            opacity: 1;
+        }
+
+        .action-btn {
+            padding: 4px 8px;
+            border: 1px solid #dee2e6;
+            background: white;
+            color: #495057;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .action-btn:hover {
+            background: #2c3e50;
+            color: white;
+            border-color: #2c3e50;
+        }
+
+        .query-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            align-items: center;
+            font-size: 0.85rem;
+            color: #6c757d;
+            margin-bottom: 12px;
+        }
+
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .model-badge {
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .model-biogpt { background: #e3f2fd; color: #1976d2; }
+        .model-tinyllama { background: #f3e5f5; color: #7b1fa2; }
+        .model-dialogpt { background: #e8f5e8; color: #388e3c; }
+
+        .confidence-indicator {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .confidence-bar {
+            width: 50px;
+            height: 4px;
+            background: #e9ecef;
+            border-radius: 2px;
+            overflow: hidden;
+        }
+
+        .confidence-fill {
+            height: 100%;
+            transition: width 0.3s ease;
+        }
+
+        .confidence-high { background: #28a745; }
+        .confidence-medium { background: #ffc107; }
+        .confidence-low { background: #dc3545; }
+
+        .query-answer-preview {
+            background: #f8f9fa;
+            padding: 12px;
+            padding-right: 40px;
+            border-radius: 4px;
+            margin-top: 12px;
+            font-size: 0.9rem;
+            line-height: 1.4;
+            color: #495057;
+            position: relative;
+        }
+
+        .answer-text {
+            display: block;
+        }
+
+        .full-answer {
+            display: none;
+        }
+
+        .expand-icon-btn {
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            width: 24px;
+            height: 24px;
+            border: none;
+            background: rgba(44, 62, 80, 0.1);
+            color: #2c3e50;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.75rem;
+            transition: all 0.2s ease;
+            opacity: 0.7;
+        }
+
+        .expand-icon-btn:hover {
+            background: rgba(44, 62, 80, 0.2);
+            opacity: 1;
+            transform: scale(1.1);
+        }
+
+        .expand-icon-btn i {
+            transition: transform 0.2s ease;
+        }
+
+        .expand-icon-btn.expanded i {
+            transform: rotate(180deg);
+        }
+
+        .status-indicator {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+        }
+
+        .status-success { background: #28a745; }
+        .status-warning { background: #ffc107; }
+        .status-error { background: #dc3545; }
+
+        .empty-queries {
+            text-align: center;
+            padding: 40px 20px;
+            color: #6c757d;
+            font-style: italic;
+        }
+
+        .empty-queries i {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            opacity: 0.5;
+        }
+
+        .loading {
+            display: none;
+            text-align: center;
+            color: #2c3e50;
+            font-weight: 600;
+            padding: 20px;
+        }
+
+        .error {
+            background: #f8d7da;
+            color: #721c24;
+            padding: 15px;
+            margin: 15px 0;
+            border: 1px solid #f5c6cb;
+        }
+
+        @media (max-width: 768px) {
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .container {
+                padding: 15px;
+            }
+
+            .answer-meta {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 10px;
+            }
+
+            .system-status {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 10px;
+            }
+
+            .system-status .status-item {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Self Fine-tuning LLM Platform</h1>
+            <p>Intelligent question answering with continuous learning</p>
+        </div>
+
+        <div class="nav-links">
+            <a href="{% url 'query_system:index' %}" class="active">
+                <i class="fas fa-home" style="margin-right: 8px;"></i>Home
+            </a>
+            <a href="{% url 'query_system:dashboard' %}">
+                <i class="fas fa-chart-line" style="margin-right: 8px;"></i>Dashboard
+            </a>
+            <a href="{% url 'query_system:topic_modeling' %}">
+                <i class="fas fa-brain" style="margin-right: 8px;"></i>Topic Modeling
+            </a>
+            <a href="{% url 'query_system:knowledge_gaps_page' %}">
+                <i class="fas fa-search" style="margin-right: 8px;"></i>Knowledge Gaps
+            </a>
+            <a href="{% url 'finetuning_pipeline:pipeline_flow' %}">
+                <i class="fas fa-cogs" style="margin-right: 8px;"></i>Finetuning Pipeline
+            </a>
+        </div>
+
+        <!-- System Status Section -->
+        <div class="system-status-section">
+            <h3 class="section-title">System Status</h3>
+            <div id="topSystemStatus" class="system-status">
+                <p>Loading system status...</p>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="query-section">
+                <div class="query-form">
+                    <h2>Ask a Question</h2>
+                    
+                    <!-- Model Selection -->
+                    <div class="form-group">
+                        <label for="modelSelect">Select Model:</label>
+                        <select id="modelSelect" class="model-selector">
+                            <option value="">🔄 Loading models...</option>
+                        </select>
+                        <div class="model-info" id="modelInfo">
+                            <span id="modelDescription">Select a model to see details</span>
+                        </div>
+                    </div>
+                    
+                    <form id="queryForm">
+                        <div class="form-group">
+                            <label for="question">Your Question:</label>
+                            <textarea 
+                                id="question" 
+                                name="question" 
+                                placeholder="Enter your question here..."
+                                required
+                            ></textarea>
+                        </div>
+                        <button type="submit" class="btn" id="submitBtn">
+                            Submit Question
+                        </button>
+                    </form>
+                </div>
+
+                <div class="loading" id="loading">
+                    <p>Processing your question...</p>
+                </div>
+
+                <div id="currentAnswer" class="current-answer" style="display: none;">
+                    <h3>Current Answer</h3>
+                    <div id="currentQuestion" class="current-question"></div>
+                    <div id="currentResponse" class="current-response"></div>
+                    <div class="answer-meta">
+                        <div>
+                            <span id="modelUsed"></span>
+                        </div>
+                        <div>
+                            <span id="processingTime"></span>
+                        </div>
+                        <div>
+                            <span id="confidenceBadge" class="confidence-badge"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recent-queries">
+                    <div class="queries-header">
+                        <h3 class="section-title">Recent Queries</h3>
+                        <div class="queries-filters">
+                            <button class="filter-btn active" data-filter="all">All</button>
+                            <button class="filter-btn" data-filter="high">High Confidence</button>
+                            <button class="filter-btn" data-filter="low">Knowledge Gaps</button>
+                            <button class="filter-btn" data-filter="today">Today</button>
+                        </div>
+                    </div>
+                    <div id="recentQueriesList">
+                        <!-- Queries will be loaded dynamically -->
+                        <div class="loading-spinner"></div>
+                        <span style="margin-left: 10px;">Loading recent queries...</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        // Form submission handler
+        document.getElementById('queryForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const question = document.getElementById('question').value.trim();
+            const selectedModel = document.getElementById('modelSelect').value;
+            
+            if (!question) {
+                alert('Please enter a question');
+                return;
+            }
+            
+            if (!selectedModel) {
+                alert('Please select a model');
+                return;
+            }
+            
+            // Show loading state
+            document.getElementById('loading').style.display = 'block';
+            document.getElementById('currentAnswer').style.display = 'none';
+            document.getElementById('submitBtn').disabled = true;
+            
+            try {
+                const response = await fetch('/api/submit/', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'X-CSRFToken': getCookie('csrftoken')
+                    },
+                    body: JSON.stringify({ 
+                        question: question,
+                        model: selectedModel 
+                    })
+                });
+                
+                const data = await response.json();
+                
+                if (response.ok) {
+                    // Display persistent answer
+                    document.getElementById('currentQuestion').textContent = question;
+                    document.getElementById('currentResponse').textContent = data.response;
+                    
+                    // Display model used
+                    const modelName = document.getElementById('modelSelect').options[document.getElementById('modelSelect').selectedIndex].text;
+                    document.getElementById('modelUsed').textContent = `Model: ${modelName}`;
+                    
+                    // Display confidence badge
+                    const badge = document.getElementById('confidenceBadge');
+                    badge.textContent = `${data.confidence_level.toUpperCase()}`;
+                    badge.className = `confidence-badge confidence-${data.confidence_level}`;
+                    
+                    // Display processing time
+                    if (data.processing_time) {
+                        document.getElementById('processingTime').textContent = 
+                            `Processing time: ${data.processing_time.toFixed(2)}s`;
+                    }
+                    
+                    // Show the answer section
+                    document.getElementById('currentAnswer').style.display = 'block';
+                    
+                    // Clear form but keep answer visible
+                    document.getElementById('question').value = '';
+                    
+                } else {
+                    throw new Error(data.error || 'Failed to process query');
+                }
+                
+            } catch (error) {
+                console.error('Error:', error);
+                alert('Error processing query: ' + error.message);
+            } finally {
+                document.getElementById('loading').style.display = 'none';
+                document.getElementById('submitBtn').disabled = false;
+            }
+        });
+        
+        // Load system status
+        async function loadSystemStatus() {
+            try {
+                const response = await fetch('/api/model-status/');
+                const data = await response.json();
+                
+                if (response.ok) {
+                    const statusHTML = `
+                        <div class="status-item ${data.llm_model.is_loaded ? 'status-loaded' : ''}">
+                            <i class="fas fa-robot"></i>
+                            LLM: ${data.llm_model.is_loaded ? 'Loaded' : 'Not loaded'}
+                        </div>
+                        <div class="status-item ${data.embedding_model.is_loaded ? 'status-loaded' : ''}">
+                            <i class="fas fa-vector-square"></i>
+                            Embeddings: ${data.embedding_model.is_loaded ? 'Loaded' : 'Not loaded'}
+                        </div>
+                        <div class="status-item ${data.system_info.mps_available ? 'status-available' : ''}">
+                            <i class="fas fa-microchip"></i>
+                            MPS: ${data.system_info.mps_available ? 'Available' : 'Not available'}
+                        </div>
+                        <div class="status-item">
+                            <i class="fas fa-server"></i>
+                            Device: ${data.llm_model.device || 'Unknown'}
+                        </div>
+                    `;
+                    const topStatusDiv = document.getElementById('topSystemStatus');
+                    if (topStatusDiv) {
+                        topStatusDiv.innerHTML = statusHTML;
+                    }
+                } else {
+                    const topStatusDiv = document.getElementById('topSystemStatus');
+                    if (topStatusDiv) {
+                        topStatusDiv.innerHTML = '<p>Status unavailable</p>';
+                    }
+                }
+            } catch (error) {
+                console.error('Error loading system status:', error);
+                const topStatusDiv = document.getElementById('topSystemStatus');
+                if (topStatusDiv) {
+                    topStatusDiv.innerHTML = '<p>Status unavailable</p>';
+                }
+            }
+        }
+        
+        
+        // Load failed queries
+        async function loadKnowledgeGaps() {
+            try {
+                const response = await fetch('/api/knowledge-gaps-topics/');
+                const data = await response.json();
+                
+                if (response.ok) {
+                    showKnowledgeGapsModal(data);
+                } else {
+                    alert('Error loading knowledge gaps: ' + (data.error || 'Unknown error'));
+                }
+            } catch (error) {
+                console.error('Error loading knowledge gaps:', error);
+                alert('Error loading knowledge gaps');
+            }
+        }
+
+        function showKnowledgeGapsModal(data) {
+            // Create modal HTML
+            const modalHTML = `
+                <div id="knowledgeGapsModal" style="
+                    position: fixed;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    background: rgba(0,0,0,0.5);
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    z-index: 1000;
+                ">
+                    <div style="
+                        background: white;
+                        padding: 30px;
+                        border-radius: 8px;
+                        max-width: 800px;
+                        max-height: 80vh;
+                        overflow-y: auto;
+                        box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+                    ">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                            <h2 style="margin: 0; color: #2c3e50;">🔍 Knowledge Gaps Analysis</h2>
+                            <button onclick="closeKnowledgeGapsModal()" style="
+                                background: none;
+                                border: none;
+                                font-size: 24px;
+                                cursor: pointer;
+                                color: #666;
+                            ">&times;</button>
+                        </div>
+                        
+                        <div style="margin-bottom: 20px; padding: 15px; background: #f8f9fa; border-radius: 4px;">
+                            <p style="margin: 0;"><strong>Total Knowledge Gaps:</strong> ${data.total_knowledge_gaps}</p>
+                            <p style="margin: 5px 0 0 0;"><strong>Unique Topics:</strong> ${data.unique_topics}</p>
+                        </div>
+                        
+                        <h3 style="color: #2c3e50; margin-bottom: 15px;">Missing Topics (Weighted by Frequency)</h3>
+                        <div id="topicsVisualization" style="
+                            border: 1px solid #ddd;
+                            padding: 20px;
+                            border-radius: 4px;
+                            background: #fafafa;
+                            text-align: center;
+                            line-height: 2.5;
+                        ">
+                            ${generateTopicsVisualization(data.all_topics)}
+                        </div>
+                        
+                        <h3 style="color: #2c3e50; margin: 25px 0 15px 0;">Top Missing Topics Details</h3>
+                        <div id="topicsDetails">
+                            ${generateTopicsDetails(data.topics)}
+                        </div>
+                    </div>
+                </div>
+            `;
+            
+            // Add modal to page
+            document.body.insertAdjacentHTML('beforeend', modalHTML);
+        }
+
+        function generateTopicsVisualization(topics) {
+            if (!topics || topics.length === 0) {
+                return '<p style="color: #666; font-style: italic;">No knowledge gaps found!</p>';
+            }
+
+            return topics.map(topic => {
+                const fontSize = Math.max(12, Math.min(32, 12 + topic.weight * 10));
+                const opacity = 0.6 + (topic.weight * 0.4);
+                const colors = ['#e17055', '#fdcb6e', '#a29bfe', '#fd79a8', '#6c5ce7', '#00b894'];
+                const color = colors[Math.floor(Math.random() * colors.length)];
+                
+                return `<span style="
+                    font-size: ${fontSize}px;
+                    color: ${color};
+                    opacity: ${opacity};
+                    font-weight: 600;
+                    margin: 5px;
+                    display: inline-block;
+                    padding: 5px 10px;
+                    border: 1px solid ${color};
+                    border-radius: 15px;
+                    background: rgba(255,255,255,0.8);
+                    transition: transform 0.2s;
+                " 
+                onmouseover="this.style.transform='scale(1.1)'"
+                onmouseout="this.style.transform='scale(1)'"
+                title="${topic.count} occurrences (${topic.percentage}%)">
+                    ${topic.topic}
+                </span>`;
+            }).join(' ');
+        }
+
+        function generateTopicsDetails(topics) {
+            if (!topics || topics.length === 0) {
+                return '<p style="color: #666; font-style: italic;">No detailed topics available.</p>';
+            }
+
+            return topics.slice(0, 5).map(topic => `
+                <div style="
+                    border: 1px solid #ddd;
+                    padding: 15px;
+                    margin-bottom: 10px;
+                    border-radius: 4px;
+                    background: white;
+                ">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                        <h4 style="margin: 0; color: #2c3e50;">${topic.topic}</h4>
+                        <div style="font-size: 0.9rem; color: #666;">
+                            <strong>${topic.count}</strong> occurrences (${topic.percentage}%)
+                        </div>
+                    </div>
+                    ${topic.sample_queries && topic.sample_queries.length > 0 ? `
+                        <div style="margin-top: 10px;">
+                            <strong style="color: #666; font-size: 0.9rem;">Sample Questions:</strong>
+                            <ul style="margin: 5px 0 0 20px; font-size: 0.9rem; color: #555;">
+                                ${topic.sample_queries.map(q => `
+                                    <li style="margin-bottom: 3px;">"${q.question.substring(0, 60)}${q.question.length > 60 ? '...' : ''}"</li>
+                                `).join('')}
+                            </ul>
+                        </div>
+                    ` : ''}
+                </div>
+            `).join('');
+        }
+
+        function closeKnowledgeGapsModal() {
+            const modal = document.getElementById('knowledgeGapsModal');
+            if (modal) {
+                modal.remove();
+            }
+        }
+
+        // Load recent queries with enhanced display
+        async function loadRecentQueries(filter = 'all') {
+            try {
+                const response = await fetch('/api/queries/?limit=10');
+                const queries = await response.json();
+                
+                const container = document.getElementById('recentQueriesList');
+                
+                if (!queries || queries.length === 0) {
+                    container.innerHTML = `
+                        <div class="empty-queries">
+                            <i class="fas fa-comments"></i>
+                            <p>No recent queries yet.</p>
+                            <p>Ask your first question above to get started!</p>
+                        </div>
+                    `;
+                    return;
+                }
+
+                const filteredQueries = filterQueries(queries, filter);
+                container.innerHTML = filteredQueries.map(query => createQueryCard(query)).join('');
+                
+                // Add event listeners for actions
+                setupQueryActions();
+                
+            } catch (error) {
+                console.error('Error loading recent queries:', error);
+                document.getElementById('recentQueriesList').innerHTML = `
+                    <div class="empty-queries">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <p>Failed to load recent queries.</p>
+                    </div>
+                `;
+            }
+        }
+
+        function filterQueries(queries, filter) {
+            const now = new Date();
+            const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+            
+            switch(filter) {
+                case 'high':
+                    return queries.filter(q => (q.confidence_score || 0) > 0.7);
+                case 'low':
+                    return queries.filter(q => (q.confidence_score || 0) < 0.5);
+                case 'today':
+                    return queries.filter(q => new Date(q.created_at) >= today);
+                default:
+                    return queries;
+            }
+        }
+
+        function createQueryCard(query) {
+            const confidence = query.confidence_score || 0;
+            const confidenceClass = confidence > 0.7 ? 'high' : confidence > 0.4 ? 'medium' : 'low';
+            const statusClass = confidence > 0.5 ? 'success' : confidence > 0.3 ? 'warning' : 'error';
+            
+            const modelName = query.model_version || 'Unknown';
+            const modelClass = modelName.toLowerCase().includes('biogpt') ? 'biogpt' : 
+                              modelName.toLowerCase().includes('tinyllama') ? 'tinyllama' : 'dialogpt';
+            
+            // Create display name for model badge
+            let displayModelName = 'Unknown';
+            if (modelName.includes('BIO_GPT')) {
+                displayModelName = 'BioGPT';
+            } else if (modelName.includes('TINY_LLAMA')) {
+                displayModelName = 'TinyLlama';
+            } else if (modelName.includes('DIALO_GPT_SMALL')) {
+                displayModelName = 'DIALO-S';
+            } else if (modelName.includes('DIALO_GPT_MEDIUM')) {
+                displayModelName = 'DIALO-M';
+            } else {
+                displayModelName = modelName.split('_')[0] || 'Unknown';
+            }
+            
+            const createdDate = new Date(query.created_at);
+            const timeAgo = getTimeAgo(createdDate);
+            
+            return `
+                <div class="query-item" data-query-id="${query.id}">
+                    <div class="status-indicator status-${statusClass}"></div>
+                    <div class="query-header">
+                        <div class="query-question">${query.question}</div>
+                        <div class="query-actions">
+                            <button class="action-btn" onclick="rerunQuery('${query.question}', '${modelName}')" title="Rerun Query">
+                                <i class="fas fa-redo"></i>
+                            </button>
+                            <button class="action-btn" onclick="copyQuery('${query.question}')" title="Copy Question">
+                                <i class="fas fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="query-meta">
+                        <div class="meta-item">
+                            <i class="fas fa-clock"></i>
+                            ${timeAgo}
+                        </div>
+                        <div class="meta-item">
+                            <span class="model-badge model-${modelClass}">${displayModelName}</span>
+                        </div>
+                        <div class="meta-item confidence-indicator">
+                            <i class="fas fa-chart-bar"></i>
+                            <div class="confidence-bar">
+                                <div class="confidence-fill confidence-${confidenceClass}" style="width: ${confidence * 100}%"></div>
+                            </div>
+                            <span>${(confidence * 100).toFixed(0)}%</span>
+                        </div>
+                        ${query.processing_time ? `
+                        <div class="meta-item">
+                            <i class="fas fa-stopwatch"></i>
+                            ${query.processing_time.toFixed(2)}s
+                        </div>` : ''}
+                    </div>
+                    ${query.response ? `
+                    <div class="query-answer-preview">
+                        <div class="answer-text">${query.response.length > 150 ? query.response.substring(0, 150) + '...' : query.response}</div>
+                        <div class="full-answer" style="display: none;">${query.response}</div>
+                        ${query.response.length > 150 ? '<button class="expand-icon-btn" onclick="toggleAnswerExpansion(this)" title="Expand answer"><i class="fas fa-chevron-down"></i></button>' : ''}
+                    </div>` : ''}
+                </div>
+            `;
+        }
+
+        function getTimeAgo(date) {
+            const now = new Date();
+            const diffInSeconds = Math.floor((now - date) / 1000);
+            
+            if (diffInSeconds < 60) return 'Just now';
+            if (diffInSeconds < 3600) return `${Math.floor(diffInSeconds / 60)}m ago`;
+            if (diffInSeconds < 86400) return `${Math.floor(diffInSeconds / 3600)}h ago`;
+            return `${Math.floor(diffInSeconds / 86400)}d ago`;
+        }
+
+        function setupQueryFilters() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            filterButtons.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(b => b.classList.remove('active'));
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    // Load queries with filter
+                    loadRecentQueries(this.dataset.filter);
+                });
+            });
+        }
+
+        function setupQueryActions() {
+            // Event listeners are now handled via onclick in the HTML
+            console.log('Query actions setup completed');
+        }
+
+        function toggleAnswerExpansion(expandBtn) {
+            const preview = expandBtn.closest('.query-answer-preview');
+            const answerText = preview.querySelector('.answer-text');
+            const fullAnswer = preview.querySelector('.full-answer');
+            
+            const isExpanded = fullAnswer.style.display !== 'none';
+            
+            if (isExpanded) {
+                // Collapse - show truncated text
+                answerText.style.display = 'block';
+                fullAnswer.style.display = 'none';
+                expandBtn.classList.remove('expanded');
+                expandBtn.title = 'Expand answer';
+            } else {
+                // Expand - show full text
+                answerText.style.display = 'none';
+                fullAnswer.style.display = 'block';
+                expandBtn.classList.add('expanded');
+                expandBtn.title = 'Collapse answer';
+            }
+        }
+
+        function rerunQuery(question, model) {
+            document.getElementById('queryInput').value = question;
+            // Set model if available
+            const modelSelect = document.getElementById('modelSelect');
+            
+            // Map display names back to model keys
+            let modelKey = '';
+            if (model.includes('BIO_GPT')) {
+                modelKey = 'BIO_GPT';
+            } else if (model.includes('TINY_LLAMA')) {
+                modelKey = 'TINY_LLAMA';
+            } else if (model.includes('DIALO_GPT_SMALL')) {
+                modelKey = 'DIALO_GPT_SMALL';
+            } else if (model.includes('DIALO_GPT_MEDIUM')) {
+                modelKey = 'DIALO_GPT_MEDIUM';
+            }
+            
+            // Find and select the matching option
+            for (let option of modelSelect.options) {
+                if (option.value === modelKey || option.text.includes(model)) {
+                    modelSelect.value = option.value;
+                    break;
+                }
+            }
+            
+            // Scroll to form
+            document.getElementById('queryInput').scrollIntoView({ behavior: 'smooth' });
+            document.getElementById('queryInput').focus();
+        }
+
+        function copyQuery(question) {
+            navigator.clipboard.writeText(question).then(() => {
+                // Show temporary feedback
+                const btn = event.target.closest('.action-btn');
+                const originalHTML = btn.innerHTML;
+                btn.innerHTML = '<i class="fas fa-check"></i>';
+                setTimeout(() => {
+                    btn.innerHTML = originalHTML;
+                }, 1000);
+            }).catch(err => {
+                console.error('Failed to copy text: ', err);
+            });
+        }
+        
+        // Get CSRF token
+        function getCookie(name) {
+            let cookieValue = null;
+            if (document.cookie && document.cookie !== '') {
+                const cookies = document.cookie.split(';');
+                for (let i = 0; i < cookies.length; i++) {
+                    const cookie = cookies[i].trim();
+                    if (cookie.substring(0, name.length + 1) === (name + '=')) {
+                        cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
+                        break;
+                    }
+                }
+            }
+            return cookieValue;
+        }
+        
+        // Load system status on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            loadAvailableModels();
+            loadSystemStatus();
+            loadRecentQueries();
+            setupQueryFilters();
+        });
+
+        // Load available models
+        async function loadAvailableModels() {
+            try {
+                const response = await fetch('/api/available-models/');
+                const data = await response.json();
+                
+                const modelSelect = document.getElementById('modelSelect');
+                const modelInfo = document.getElementById('modelInfo');
+                const modelDescription = document.getElementById('modelDescription');
+                
+                // Clear loading option
+                modelSelect.innerHTML = '';
+                
+                // Add model options
+                data.models.forEach(model => {
+                    const option = document.createElement('option');
+                    option.value = model.key;
+                    option.textContent = model.display_name;
+                    option.dataset.description = model.description;
+                    
+                    if (model.key === data.default_model) {
+                        option.selected = true;
+                    }
+                    
+                    modelSelect.appendChild(option);
+                });
+                
+                // Update model info on selection
+                modelSelect.addEventListener('change', function() {
+                    const selectedOption = this.options[this.selectedIndex];
+                    if (selectedOption && selectedOption.dataset.description) {
+                        modelDescription.textContent = selectedOption.dataset.description;
+                        modelInfo.classList.add('active');
+                    } else {
+                        modelDescription.textContent = 'Select a model to see details';
+                        modelInfo.classList.remove('active');
+                    }
+                });
+                
+                // Trigger initial update
+                if (modelSelect.selectedIndex >= 0) {
+                    modelSelect.dispatchEvent(new Event('change'));
+                }
+                
+            } catch (error) {
+                console.error('Failed to load models:', error);
+                const modelSelect = document.getElementById('modelSelect');
+                modelSelect.innerHTML = '<option value="">Error loading models</option>';
+            }
+        }
+    </script>
+</body>
+</html>

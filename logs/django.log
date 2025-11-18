@@ -1,0 +1,3149 @@
+Watching for file changes with StatReloader
+Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+Bad Request: /
+"GET / HTTP/1.1" 400 70443
+Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+Bad Request: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 400 70404
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/urls.py changed, reloading.
+Watching for file changes with StatReloader
+Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+Bad Request: /admin
+"GET /admin HTTP/1.1" 400 70408
+Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '0.0.0.0:8000'. You may need to add '0.0.0.0' to ALLOWED_HOSTS.
+Bad Request: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 400 70409
+/Users/saiakhil/Documents/Thesis/self_learning_llms/self_finetuning_llm/settings.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 15432
+"GET /api/model-status/ HTTP/1.1" 200 301
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 4009
+"POST /api/submit/ HTTP/1.1" 201 550
+"GET / HTTP/1.1" 200 15710
+"GET /api/model-status/ HTTP/1.1" 200 301
+Internal Server Error: /api/failed-queries/
+"GET /api/failed-queries/ HTTP/1.1" 500 42
+/Users/saiakhil/Documents/Thesis/self_learning_llms/self_finetuning_llm/settings.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /admin HTTP/1.1" 301 0
+"GET /admin/ HTTP/1.1" 302 0
+"GET /admin/login/?next=/admin/ HTTP/1.1" 200 4181
+"GET /static/admin/css/base.css HTTP/1.1" 200 21207
+"GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2694
+"GET /static/admin/css/login.css HTTP/1.1" 200 958
+"GET /static/admin/css/responsive.css HTTP/1.1" 200 18533
+"GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2929
+"GET /static/admin/js/theme.js HTTP/1.1" 200 1943
+"GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+"POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+"GET /admin/ HTTP/1.1" 200 5556
+"GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+"GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 380
+"GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 331
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/services.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /admin/auth/group/ HTTP/1.1" 200 7251
+"GET /static/admin/css/changelists.css HTTP/1.1" 200 6566
+"GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+"GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 8943
+"GET /static/admin/js/core.js HTTP/1.1" 200 5682
+"GET /admin/jsi18n/ HTTP/1.1" 200 3343
+"GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+"GET /static/admin/js/actions.js HTTP/1.1" 200 7872
+"GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+"GET /static/admin/img/search.svg HTTP/1.1" 200 458
+"GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 292458
+"GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 232381
+"GET /static/admin/js/filters.js HTTP/1.1" 200 978
+"GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 331
+"GET /admin/auth/user/ HTTP/1.1" 200 10456
+"GET /static/admin/img/icon-yes.svg HTTP/1.1" 200 436
+"GET /admin/jsi18n/ HTTP/1.1" 200 3343
+"GET /static/admin/img/sorting-icons.svg HTTP/1.1" 200 1097
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/services.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/self_finetuning_llm/settings.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 15710
+"GET /api/model-status/ HTTP/1.1" 200 301
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 15710
+Internal Server Error: /api/model-status/
+"GET /api/model-status/ HTTP/1.1" 500 38
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/services.py changed, reloading.
+Watching for file changes with StatReloader
+"POST /api/submit/ HTTP/1.1" 201 548
+"GET / HTTP/1.1" 200 16098
+Internal Server Error: /api/model-status/
+"GET /api/model-status/ HTTP/1.1" 500 38
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/services.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/urls.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/admin.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 16320
+Internal Server Error: /dashboard/
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py", line 351, in queries_dashboard
+    return render(request, 'query_system/dashboard.html', context)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/loader.py", line 15, in get_template
+    return engine.get_template(template_name)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/backends/django.py", line 33, in get_template
+    return Template(self.engine.get_template(template_name), self)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/engine.py", line 175, in get_template
+    template, origin = self.find_template(template_name)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/engine.py", line 157, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/loaders/cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/loaders/base.py", line 28, in get_template
+    return Template(
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/base.py", line 200, in compile_nodelist
+    return parser.parse()
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/base.py", line 513, in parse
+    raise self.error(token, e)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/base.py", line 511, in parse
+    compiled_result = compile_func(self, token)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/defaulttags.py", line 953, in do_if
+    nodelist = parser.parse(("elif", "else", "endif"))
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/base.py", line 484, in parse
+    raise self.error(token, e)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/base.py", line 482, in parse
+    filter_expression = self.compile_filter(token.contents)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/base.py", line 600, in compile_filter
+    return FilterExpression(token, self)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/base.py", line 698, in __init__
+    filter_func = parser.find_filter(filter_name)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/base.py", line 606, in find_filter
+    raise TemplateSyntaxError("Invalid filter: '%s'" % filter_name)
+django.template.exceptions.TemplateSyntaxError: Invalid filter: 'mul'
+"GET /dashboard/ HTTP/1.1" 500 237298
+"GET /api/model-status/ HTTP/1.1" 200 308
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+Internal Server Error: /dashboard/
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py", line 351, in queries_dashboard
+    return render(request, 'query_system/dashboard.html', context)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/loader.py", line 15, in get_template
+    return engine.get_template(template_name)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/backends/django.py", line 33, in get_template
+    return Template(self.engine.get_template(template_name), self)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/engine.py", line 175, in get_template
+    template, origin = self.find_template(template_name)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/engine.py", line 157, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/loaders/cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/loaders/base.py", line 28, in get_template
+    return Template(
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/base.py", line 154, in __init__
+    self.nodelist = self.compile_nodelist()
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/base.py", line 200, in compile_nodelist
+    return parser.parse()
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/base.py", line 513, in parse
+    raise self.error(token, e)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/base.py", line 511, in parse
+    compiled_result = compile_func(self, token)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/defaulttags.py", line 953, in do_if
+    nodelist = parser.parse(("elif", "else", "endif"))
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/base.py", line 484, in parse
+    raise self.error(token, e)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/base.py", line 482, in parse
+    filter_expression = self.compile_filter(token.contents)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/base.py", line 600, in compile_filter
+    return FilterExpression(token, self)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/base.py", line 698, in __init__
+    filter_func = parser.find_filter(filter_name)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/base.py", line 606, in find_filter
+    raise TemplateSyntaxError("Invalid filter: '%s'" % filter_name)
+django.template.exceptions.TemplateSyntaxError: Invalid filter: 'mul'
+"GET /dashboard/ HTTP/1.1" 500 236628
+"GET / HTTP/1.1" 200 16320
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /dashboard/ HTTP/1.1" 200 19066
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 16320
+"GET /api/model-status/ HTTP/1.1" 200 308
+"POST /api/submit/ HTTP/1.1" 201 784
+"GET / HTTP/1.1" 200 16712
+"GET /api/model-status/ HTTP/1.1" 200 308
+/Users/saiakhil/Documents/Thesis/self_learning_llms/self_finetuning_llm/settings.py changed, reloading.
+Watching for file changes with StatReloader
+"POST /api/submit/ HTTP/1.1" 201 1465
+"GET / HTTP/1.1" 200 17599
+"GET /api/model-status/ HTTP/1.1" 200 308
+"GET /dashboard/ HTTP/1.1" 200 25247
+"POST /api/query/5/feedback/ HTTP/1.1" 200 1476
+"GET /dashboard/ HTTP/1.1" 200 25728
+"GET / HTTP/1.1" 200 17599
+"GET /api/model-status/ HTTP/1.1" 200 308
+"GET /dashboard/ HTTP/1.1" 200 25728
+"GET / HTTP/1.1" 200 17599
+"GET /api/model-status/ HTTP/1.1" 200 308
+"GET /api/failed-queries/ HTTP/1.1" 200 1478
+"GET / HTTP/1.1" 200 18205
+"GET /api/model-status/ HTTP/1.1" 200 308
+"POST /api/submit/ HTTP/1.1" 201 2037
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /dashboard/ HTTP/1.1" 200 28020
+"POST /api/query/6/feedback/ HTTP/1.1" 200 2048
+"GET /dashboard/ HTTP/1.1" 200 28636
+"GET / HTTP/1.1" 200 18640
+"GET /api/model-status/ HTTP/1.1" 200 380
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/optimized_services.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/model_manager.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/model_manager.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/self_finetuning_llm/settings.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /dashboard/ HTTP/1.1" 200 30933
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/model_manager.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 19049
+"GET / HTTP/1.1" 200 19049
+"GET / HTTP/1.1" 200 19049
+"GET / HTTP/1.1" 200 19049
+"GET /api/model-status/ HTTP/1.1" 200 379
+"GET /api/model-status/ HTTP/1.1" 200 379
+- Broken pipe from ('127.0.0.1', 62306)
+- Broken pipe from ('127.0.0.1', 62305)
+"GET /api/model-status/ HTTP/1.1" 200 381
+- Broken pipe from ('127.0.0.1', 62310)
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/model_manager.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/model_manager.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /dashboard/ HTTP/1.1" 200 30933
+"GET / HTTP/1.1" 200 19049
+"GET /api/model-status/ HTTP/1.1" 200 380
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 19049
+"GET /api/model-status/ HTTP/1.1" 200 381
+"GET /dashboard/ HTTP/1.1" 200 31870
+"GET / HTTP/1.1" 200 19049
+"GET /api/model-status/ HTTP/1.1" 200 381
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/model_manager.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 19049
+"GET /api/model-status/ HTTP/1.1" 200 379
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/model_manager.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /dashboard/ HTTP/1.1" 200 42386
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/model_manager.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 19049
+"GET /api/model-status/ HTTP/1.1" 200 379
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 19486
+"GET / HTTP/1.1" 200 19486
+"GET / HTTP/1.1" 200 19486
+"GET /api/model-status/ HTTP/1.1" 200 380
+- Broken pipe from ('127.0.0.1', 62713)
+"GET /api/model-status/ HTTP/1.1" 200 379
+- Broken pipe from ('127.0.0.1', 62712)
+"GET /dashboard/ HTTP/1.1" 200 47410
+Watching for file changes with StatReloader
+"GET /dashboard/ HTTP/1.1" 200 47606
+"GET /dashboard/ HTTP/1.1" 200 47606
+"GET / HTTP/1.1" 200 19486
+"GET /dashboard/ HTTP/1.1" 200 47606
+"GET /api/model-status/ HTTP/1.1" 200 380
+"GET /admin/ HTTP/1.1" 200 7695
+"GET /static/admin/css/base.css HTTP/1.1" 304 0
+"GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+"GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+"GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+"GET /static/admin/css/dashboard.css HTTP/1.1" 304 0
+"GET /static/admin/js/theme.js HTTP/1.1" 304 0
+"GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+"GET /static/admin/img/icon-changelink.svg HTTP/1.1" 304 0
+"GET /static/admin/img/icon-addlink.svg HTTP/1.1" 304 0
+"GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 200 581
+"GET / HTTP/1.1" 200 19486
+"GET /api/model-status/ HTTP/1.1" 200 380
+"GET /dashboard/ HTTP/1.1" 200 47606
+"GET / HTTP/1.1" 200 19486
+"GET /api/model-status/ HTTP/1.1" 200 380
+"POST /api/submit/ HTTP/1.1" 201 1938
+"POST /api/submit/ HTTP/1.1" 201 1472
+"POST /api/submit/ HTTP/1.1" 201 1338
+"GET /dashboard/ HTTP/1.1" 200 61732
+"POST /api/query/11/feedback/ HTTP/1.1" 200 1349
+"GET /dashboard/ HTTP/1.1" 200 62375
+"GET / HTTP/1.1" 200 20411
+"GET /api/model-status/ HTTP/1.1" 200 380
+"GET /dashboard/ HTTP/1.1" 200 62375
+"GET / HTTP/1.1" 200 20411
+"GET /api/model-status/ HTTP/1.1" 200 380
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 20411
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 4365
+"GET /dashboard/ HTTP/1.1" 200 66600
+"GET /api/model-status/ HTTP/1.1" 200 379
+Internal Server Error: /knowledge/api/topics/from-sentences/
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 500 59
+"GET /admin/ HTTP/1.1" 302 0
+"GET /admin/login/?next=/admin/ HTTP/1.1" 200 4181
+"GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2929
+"GET /static/admin/css/login.css HTTP/1.1" 200 958
+"GET /static/admin/js/theme.js HTTP/1.1" 200 1943
+"GET /static/admin/css/responsive.css HTTP/1.1" 200 18533
+"GET /static/admin/css/base.css HTTP/1.1" 200 21207
+"GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+"GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2694
+"GET / HTTP/1.1" 200 20411
+"GET /api/model-status/ HTTP/1.1" 200 379
+"GET /dashboard/ HTTP/1.1" 200 66600
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/topic_modeler.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/topic_modeler.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /dashboard/ HTTP/1.1" 200 67912
+"GET /dashboard/ HTTP/1.1" 200 67912
+"GET /dashboard/ HTTP/1.1" 200 67912
+"GET /dashboard/ HTTP/1.1" 200 67912
+Internal Server Error: /knowledge/api/topics/from-sentences/
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 500 59
+"GET /dashboard/ HTTP/1.1" 200 67912
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/topic_modeler.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /dashboard/ HTTP/1.1" 200 67912
+Internal Server Error: /knowledge/api/topics/from-sentences/
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 500 59
+Internal Server Error: /knowledge/api/topics/from-sentences/
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 500 59
+Internal Server Error: /knowledge/api/topics/from-sentences/
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 500 59
+"GET / HTTP/1.1" 200 20411
+"GET /dashboard/ HTTP/1.1" 200 67912
+"GET /api/model-status/ HTTP/1.1" 200 380
+Internal Server Error: /knowledge/api/topics/from-sentences/
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 500 104
+/Users/saiakhil/Documents/Thesis/self_learning_llms/self_finetuning_llm/settings.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Internal Server Error: /knowledge/api/topics/from-sentences/
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 500 138
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/topic_modeler.py changed, reloading.
+Watching for file changes with StatReloader
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 200 666
+"POST /knowledge/api/topics/from-document/ HTTP/1.1" 200 630
+"GET /dashboard/ HTTP/1.1" 200 67912
+"GET / HTTP/1.1" 200 20411
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 4365
+"GET /api/model-status/ HTTP/1.1" 200 380
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /dashboard/ HTTP/1.1" 200 67912
+Internal Server Error: /knowledge/api/topics/from-sentences/
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 500 59
+Internal Server Error: /knowledge/api/topics/from-sentences/
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 500 59
+Internal Server Error: /knowledge/api/topics/from-sentences/
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 500 59
+Internal Server Error: /knowledge/api/topics/from-sentences/
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 500 59
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/topic_modeler.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/topic_modeler.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/topic_modeler.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/topic_modeler.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/topic_modeler.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/topic_modeler.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/topic_modeler.py changed, reloading.
+Watching for file changes with StatReloader
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 200 480
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 200 707
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/topic_modeler.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /dashboard/ HTTP/1.1" 200 68548
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 200 564
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 200 424
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 200 764
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/topic_modeler.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/topic_modeler.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/topic_modeler.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/topic_modeler.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/topic_modeler.py changed, reloading.
+Watching for file changes with StatReloader
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 200 898
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 200 842
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 200 842
+"GET /dashboard/ HTTP/1.1" 200 68548
+"GET /dashboard/ HTTP/1.1" 200 68548
+"GET /dashboard/ HTTP/1.1" 200 68548
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/topic_modeler.py changed, reloading.
+Watching for file changes with StatReloader
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 200 478
+"POST /knowledge/api/topics/from-document/ HTTP/1.1" 200 470
+"POST /knowledge/api/topics/from-document/ HTTP/1.1" 200 470
+"POST /knowledge/api/topics/from-document/ HTTP/1.1" 200 470
+"POST /knowledge/api/topics/from-document/ HTTP/1.1" 200 470
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 200 422
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/topic_modeler.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/views.py changed, reloading.
+Watching for file changes with StatReloader
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 200 322
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 200 904
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/topic_modeler.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/topic_modeler.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/topic_modeler.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/topic_modeler.py changed, reloading.
+Watching for file changes with StatReloader
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 200 853
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 20411
+"GET /dashboard/ HTTP/1.1" 200 69466
+"GET /api/model-status/ HTTP/1.1" 200 381
+"POST /knowledge/api/topics/from-document/ HTTP/1.1" 200 1004
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 200 900
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 200 752
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 200 972
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/urls.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /topics/ HTTP/1.1" 200 14198
+"GET /topics/ HTTP/1.1" 200 14198
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 200 557
+"GET /dashboard/ HTTP/1.1" 200 62451
+"GET /dashboard/ HTTP/1.1" 200 62451
+"GET / HTTP/1.1" 200 20481
+"GET /api/model-status/ HTTP/1.1" 200 381
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+"POST /api/submit/ HTTP/1.1" 201 2135
+"POST /api/submit/ HTTP/1.1" 201 1805
+"POST /api/submit/ HTTP/1.1" 201 1516
+"GET /topics/ HTTP/1.1" 200 14198
+"GET /dashboard/ HTTP/1.1" 200 77310
+"GET /topics/ HTTP/1.1" 200 14198
+"GET /admin/ HTTP/1.1" 302 0
+"GET /admin/login/?next=/admin/ HTTP/1.1" 200 4181
+"GET /dashboard/ HTTP/1.1" 200 77310
+"GET / HTTP/1.1" 200 20519
+"GET /api/model-status/ HTTP/1.1" 200 380
+"GET /dashboard/ HTTP/1.1" 200 77310
+/Users/saiakhil/Documents/Thesis/self_learning_llms/self_finetuning_llm/settings.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/model_manager.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/model_manager.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/model_manager.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/model_manager.py changed, reloading.
+Watching for file changes with StatReloader
+"POST /api/submit/ HTTP/1.1" 201 435
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/model_manager.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 20471
+"GET /api/model-status/ HTTP/1.1" 200 362
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/model_manager.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/views.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/self_finetuning_llm/settings.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 20471
+"GET /api/model-status/ HTTP/1.1" 200 361
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 20471
+"GET /api/model-status/ HTTP/1.1" 200 362
+"POST /api/submit/ HTTP/1.1" 201 340
+"POST /api/submit/ HTTP/1.1" 201 411
+"POST /api/submit/ HTTP/1.1" 201 390
+"POST /api/submit/ HTTP/1.1" 201 365
+/Users/saiakhil/Documents/Thesis/self_learning_llms/self_finetuning_llm/settings.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/urls.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/urls.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 24879
+Internal Server Error: /api/available-models/
+"GET /api/available-models/ HTTP/1.1" 500 42
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 384
+"POST /api/submit/ HTTP/1.1" 201 754
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/urls.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/urls.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/urls.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 24827
+"GET /api/available-models/ HTTP/1.1" 200 384
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /dashboard/ HTTP/1.1" 200 93003
+"GET / HTTP/1.1" 200 24827
+"GET /api/available-models/ HTTP/1.1" 200 384
+"GET /api/model-status/ HTTP/1.1" 200 362
+"POST /api/submit/ HTTP/1.1" 201 372
+"POST /api/submit/ HTTP/1.1" 201 422
+"POST /api/submit/ HTTP/1.1" 201 418
+"POST /api/submit/ HTTP/1.1" 201 451
+"POST /api/submit/ HTTP/1.1" 201 696
+"POST /api/submit/ HTTP/1.1" 201 369
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/multi_model_manager.py changed, reloading.
+Watching for file changes with StatReloader
+"POST /api/submit/ HTTP/1.1" 201 418
+"GET / HTTP/1.1" 200 24729
+"GET /api/available-models/ HTTP/1.1" 200 384
+"GET /api/model-status/ HTTP/1.1" 200 361
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/multi_model_manager.py changed, reloading.
+Watching for file changes with StatReloader
+"POST /api/submit/ HTTP/1.1" 201 908
+"POST /api/submit/ HTTP/1.1" 201 438
+/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/urllib3/util/wait.py changed, reloading.
+Watching for file changes with StatReloader
+/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/mpmath/matrices/__init__.py changed, reloading.
+Watching for file changes with StatReloader
+/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/sympy/assumptions/relation/equality.py changed, reloading.
+Watching for file changes with StatReloader
+/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/yaml/constructor.py changed, reloading.
+Watching for file changes with StatReloader
+/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/filelock/_util.py changed, reloading.
+Watching for file changes with StatReloader
+/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/torch/ao/quantization/fuser_method_mappings.py changed, reloading.
+Watching for file changes with StatReloader
+/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/db/models/fields/related_lookups.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 24740
+"GET /api/available-models/ HTTP/1.1" 200 384
+"GET /api/model-status/ HTTP/1.1" 200 363
+"POST /api/submit/ HTTP/1.1" 201 1454
+"POST /api/submit/ HTTP/1.1" 201 417
+"GET /dashboard/ HTTP/1.1" 200 81595
+"GET / HTTP/1.1" 200 24727
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /api/available-models/ HTTP/1.1" 200 384
+"POST /api/submit/ HTTP/1.1" 201 405
+"POST /api/submit/ HTTP/1.1" 201 400
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 24704
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 4735
+"GET /api/available-models/ HTTP/1.1" 200 384
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /topics/ HTTP/1.1" 200 14198
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 200 956
+"GET / HTTP/1.1" 200 24704
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/available-models/ HTTP/1.1" 200 384
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 200 900
+"GET / HTTP/1.1" 200 24704
+"GET /api/available-models/ HTTP/1.1" 200 384
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET / HTTP/1.1" 200 24704
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/available-models/ HTTP/1.1" 200 384
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 4735
+"POST /api/submit/ HTTP/1.1" 201 650
+"POST /api/submit/ HTTP/1.1" 201 411
+"GET /dashboard/ HTTP/1.1" 200 75222
+"POST /api/query/35/feedback/ HTTP/1.1" 200 422
+"GET /dashboard/ HTTP/1.1" 200 75779
+"GET /topics/ HTTP/1.1" 200 14198
+"GET /dashboard/ HTTP/1.1" 200 75779
+"GET /topics/ HTTP/1.1" 200 14198
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 200 900
+"GET / HTTP/1.1" 200 24661
+"GET /api/available-models/ HTTP/1.1" 200 384
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /dashboard/ HTTP/1.1" 200 75779
+"POST /api/query/34/feedback/ HTTP/1.1" 200 661
+"GET /dashboard/ HTTP/1.1" 200 76335
+"GET /topics/ HTTP/1.1" 200 14198
+"GET / HTTP/1.1" 200 24661
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/available-models/ HTTP/1.1" 200 384
+/Users/saiakhil/Documents/Thesis/self_learning_llms/self_finetuning_llm/settings.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 24661
+"GET /api/available-models/ HTTP/1.1" 200 563
+"GET /api/model-status/ HTTP/1.1" 200 363
+"POST /api/submit/ HTTP/1.1" 201 329
+"POST /api/submit/ HTTP/1.1" 201 362
+/Users/saiakhil/Documents/Thesis/self_learning_llms/self_finetuning_llm/settings.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/self_finetuning_llm/settings.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 24643
+"GET /api/available-models/ HTTP/1.1" 200 563
+"GET /api/model-status/ HTTP/1.1" 200 362
+"POST /api/submit/ HTTP/1.1" 201 536
+/Users/saiakhil/Documents/Thesis/self_learning_llms/self_finetuning_llm/settings.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/self_finetuning_llm/settings.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 24616
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET / HTTP/1.1" 200 24616
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 24616
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 4735
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+/Users/saiakhil/Documents/Thesis/self_learning_llms/self_finetuning_llm/settings.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 24673
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 4928
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /dashboard/ HTTP/1.1" 200 78894
+"GET / HTTP/1.1" 200 24673
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /enhanced-dashboard/ HTTP/1.1" 200 304796
+"GET / HTTP/1.1" 200 24673
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /dashboard/ HTTP/1.1" 200 78894
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 24673
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /enhanced-dashboard/ HTTP/1.1" 200 307829
+"GET /api/model-status/ HTTP/1.1" 200 363
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/gemini_evaluator.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/models.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 24700
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /enhanced-dashboard/ HTTP/1.1" 200 330434
+"GET /dashboard/ HTTP/1.1" 200 78536
+"GET /topics/ HTTP/1.1" 200 14199
+"GET /admin/ HTTP/1.1" 302 0
+"GET /admin/login/?next=/admin/ HTTP/1.1" 200 4181
+"GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2929
+"GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2694
+"GET /static/admin/css/base.css HTTP/1.1" 200 21207
+"GET /static/admin/js/theme.js HTTP/1.1" 200 1943
+"GET /static/admin/css/login.css HTTP/1.1" 200 958
+"GET /static/admin/css/responsive.css HTTP/1.1" 200 18533
+"GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+"GET / HTTP/1.1" 200 24700
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET / HTTP/1.1" 200 24700
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /enhanced-dashboard/ HTTP/1.1" 200 295018
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/urls.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /enhanced-dashboard/ HTTP/1.1" 200 295001
+"GET / HTTP/1.1" 200 24609
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /dashboard/ HTTP/1.1" 200 295001
+"GET /api/model-status/ HTTP/1.1" 200 360
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/urls.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 24609
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /topics/ HTTP/1.1" 200 14199
+"GET /api/failed-queries/ HTTP/1.1" 200 9457
+"GET /api/failed-queries/ HTTP/1.1" 200 9457
+"GET / HTTP/1.1" 200 24609
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /topics/ HTTP/1.1" 200 14199
+"GET / HTTP/1.1" 200 24609
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /topics/ HTTP/1.1" 200 14199
+"GET /dashboard/ HTTP/1.1" 200 295001
+"GET / HTTP/1.1" 200 24609
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/failed-queries/ HTTP/1.1" 200 9457
+"GET /dashboard/ HTTP/1.1" 200 295001
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /dashboard/ HTTP/1.1" 200 324435
+"GET / HTTP/1.1" 200 30926
+"GET /api/available-models/ HTTP/1.1" 200 767
+Not Found: /api/knowledge-gaps-topics/
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 404 5156
+"GET /api/model-status/ HTTP/1.1" 200 361
+Not Found: /api/knowledge-gaps-topics/
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 404 5156
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /dashboard/ HTTP/1.1" 200 324435
+"GET / HTTP/1.1" 200 30926
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /dashboard/ HTTP/1.1" 200 324435
+"GET /topics/ HTTP/1.1" 200 14199
+"GET / HTTP/1.1" 200 30926
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /topics/ HTTP/1.1" 200 14199
+"GET / HTTP/1.1" 200 30926
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 6070
+"GET /dashboard/ HTTP/1.1" 200 324435
+"GET / HTTP/1.1" 200 30926
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /dashboard/ HTTP/1.1" 200 324435
+"GET / HTTP/1.1" 200 30926
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /dashboard/ HTTP/1.1" 200 324435
+"GET /topics/ HTTP/1.1" 200 14199
+"GET / HTTP/1.1" 200 30926
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /topics/ HTTP/1.1" 200 14199
+"GET /dashboard/ HTTP/1.1" 200 324435
+"GET / HTTP/1.1" 200 30926
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /api/available-models/ HTTP/1.1" 200 767
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/urls.py changed, reloading.
+Watching for file changes with StatReloader
+"POST /api/submit/ HTTP/1.1" 201 519
+"GET /dashboard/ HTTP/1.1" 200 323112
+"GET /knowledge-gaps/ HTTP/1.1" 200 12901
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 6512
+"GET /admin/ HTTP/1.1" 302 0
+"GET /admin/login/?next=/admin/ HTTP/1.1" 200 4181
+"GET /topics/ HTTP/1.1" 200 14721
+"GET /dashboard/ HTTP/1.1" 200 323112
+"GET / HTTP/1.1" 200 30896
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /topics/ HTTP/1.1" 200 14721
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /knowledge-gaps/ HTTP/1.1" 200 12901
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 6512
+"GET /topics/ HTTP/1.1" 200 14721
+"GET /dashboard/ HTTP/1.1" 200 323112
+"GET /topics/ HTTP/1.1" 200 14721
+"GET /dashboard/ HTTP/1.1" 200 323112
+"GET /knowledge-gaps/ HTTP/1.1" 200 12901
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 6512
+"GET /knowledge-gaps/ HTTP/1.1" 200 12901
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 6512
+"GET /dashboard/ HTTP/1.1" 200 323112
+"GET / HTTP/1.1" 200 30896
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /dashboard/ HTTP/1.1" 200 323112
+"GET /topics/ HTTP/1.1" 200 14721
+"GET /admin/ HTTP/1.1" 302 0
+"GET /admin/login/?next=/admin/ HTTP/1.1" 200 4181
+"GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2929
+"GET /static/admin/css/base.css HTTP/1.1" 200 21207
+"GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2694
+"GET /static/admin/css/login.css HTTP/1.1" 200 958
+"GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+"GET /static/admin/js/theme.js HTTP/1.1" 200 1943
+"GET /static/admin/css/responsive.css HTTP/1.1" 200 18533
+"GET /knowledge-gaps/ HTTP/1.1" 200 14963
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 6512
+"GET / HTTP/1.1" 200 30896
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET / HTTP/1.1" 200 30896
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /dashboard/ HTTP/1.1" 200 323112
+"GET /knowledge-gaps/ HTTP/1.1" 200 14963
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 6512
+"GET /dashboard/ HTTP/1.1" 200 323112
+"GET /knowledge-gaps/ HTTP/1.1" 200 14963
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 6512
+"GET / HTTP/1.1" 200 30896
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/available-models/ HTTP/1.1" 200 767
+"POST /api/submit/ HTTP/1.1" 201 460
+"GET /dashboard/ HTTP/1.1" 200 320471
+"GET /knowledge-gaps/ HTTP/1.1" 200 14525
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 6920
+"GET /topics/ HTTP/1.1" 200 14721
+"GET /dashboard/ HTTP/1.1" 200 320471
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/gemini_evaluator.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 30924
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"POST /api/submit/ HTTP/1.1" 201 441
+"GET /dashboard/ HTTP/1.1" 200 311880
+"GET / HTTP/1.1" 200 30931
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /api/available-models/ HTTP/1.1" 200 767
+"POST /api/submit/ HTTP/1.1" 201 498
+"GET /dashboard/ HTTP/1.1" 200 309609
+"GET /knowledge-gaps/ HTTP/1.1" 200 14525
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET / HTTP/1.1" 200 30928
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /topics/ HTTP/1.1" 200 14721
+"POST /knowledge/api/topics/from-sentences/ HTTP/1.1" 200 956
+"GET / HTTP/1.1" 200 30928
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /api/available-models/ HTTP/1.1" 200 767
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/gemini_evaluator.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 30928
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /dashboard/ HTTP/1.1" 200 309609
+"GET /knowledge-gaps/ HTTP/1.1" 200 14525
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /admin/ HTTP/1.1" 302 0
+"GET /admin/login/?next=/admin/ HTTP/1.1" 200 4181
+"GET /topics/ HTTP/1.1" 200 14721
+"GET /dashboard/ HTTP/1.1" 200 309609
+"GET /knowledge-gaps/ HTTP/1.1" 200 14525
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /dashboard/ HTTP/1.1" 200 309609
+"GET /knowledge-gaps/ HTTP/1.1" 200 14525
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /dashboard/ HTTP/1.1" 200 309609
+"GET /knowledge-gaps/ HTTP/1.1" 200 14525
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /topics/ HTTP/1.1" 200 14721
+"GET /dashboard/ HTTP/1.1" 200 309609
+"GET /knowledge-gaps/ HTTP/1.1" 200 14525
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /topics/ HTTP/1.1" 200 14721
+"GET /dashboard/ HTTP/1.1" 200 309609
+"GET /dashboard/ HTTP/1.1" 200 309609
+"GET / HTTP/1.1" 200 31244
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /dashboard/ HTTP/1.1" 200 309609
+"GET /topics/ HTTP/1.1" 200 14636
+"GET /dashboard/ HTTP/1.1" 200 309609
+"GET /knowledge-gaps/ HTTP/1.1" 200 14440
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /admin/ HTTP/1.1" 302 0
+"GET /admin/login/?next=/admin/ HTTP/1.1" 200 4181
+"GET /topics/ HTTP/1.1" 200 14636
+"GET /dashboard/ HTTP/1.1" 200 309609
+"GET /knowledge-gaps/ HTTP/1.1" 200 14440
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /topics/ HTTP/1.1" 200 14636
+"GET /knowledge-gaps/ HTTP/1.1" 200 14440
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /topics/ HTTP/1.1" 200 14636
+"GET /dashboard/ HTTP/1.1" 200 309609
+"GET / HTTP/1.1" 200 31244
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /knowledge-gaps/ HTTP/1.1" 200 14440
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /topics/ HTTP/1.1" 200 14636
+"GET /dashboard/ HTTP/1.1" 200 309609
+"GET /knowledge-gaps/ HTTP/1.1" 200 14440
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /dashboard/ HTTP/1.1" 200 309609
+"GET /dashboard/ HTTP/1.1" 200 309750
+"GET /dashboard/ HTTP/1.1" 200 309750
+"GET / HTTP/1.1" 200 31244
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /dashboard/ HTTP/1.1" 200 309750
+"GET /topics/ HTTP/1.1" 200 14636
+"GET /knowledge-gaps/ HTTP/1.1" 200 14440
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /dashboard/ HTTP/1.1" 200 309750
+"GET / HTTP/1.1" 200 31244
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /dashboard/ HTTP/1.1" 200 309750
+"GET /knowledge-gaps/ HTTP/1.1" 200 14440
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /topics/ HTTP/1.1" 200 14636
+"GET /dashboard/ HTTP/1.1" 200 309750
+"GET /knowledge-gaps/ HTTP/1.1" 200 14440
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /topics/ HTTP/1.1" 200 14636
+"GET /knowledge-gaps/ HTTP/1.1" 200 14440
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /dashboard/ HTTP/1.1" 200 309750
+"GET /knowledge-gaps/ HTTP/1.1" 200 14440
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /dashboard/ HTTP/1.1" 200 309750
+"GET / HTTP/1.1" 200 31244
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /dashboard/ HTTP/1.1" 200 309750
+"GET /knowledge-gaps/ HTTP/1.1" 200 14440
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /dashboard/ HTTP/1.1" 200 309750
+"GET /knowledge-gaps/ HTTP/1.1" 200 14440
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET / HTTP/1.1" 200 31244
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /dashboard/ HTTP/1.1" 200 309750
+"GET /knowledge-gaps/ HTTP/1.1" 200 14440
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /topics/ HTTP/1.1" 200 14636
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 31244
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /topics/ HTTP/1.1" 200 14636
+"GET /knowledge-gaps/ HTTP/1.1" 200 14440
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /dashboard/ HTTP/1.1" 200 309750
+"GET /topics/ HTTP/1.1" 200 14636
+"GET /knowledge-gaps/ HTTP/1.1" 200 14440
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /dashboard/ HTTP/1.1" 200 309750
+"GET / HTTP/1.1" 200 31244
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /knowledge-gaps/ HTTP/1.1" 200 14440
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /topics/ HTTP/1.1" 200 14636
+"GET /dashboard/ HTTP/1.1" 200 309750
+"GET /knowledge-gaps/ HTTP/1.1" 200 14440
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /topics/ HTTP/1.1" 200 14636
+"GET /dashboard/ HTTP/1.1" 200 309750
+"GET /old-dashboard/ HTTP/1.1" 200 74007
+"GET / HTTP/1.1" 200 31244
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /dashboard/ HTTP/1.1" 200 309750
+"GET /knowledge-gaps/ HTTP/1.1" 200 14440
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET / HTTP/1.1" 200 31244
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /dashboard/ HTTP/1.1" 200 309750
+"GET /knowledge-gaps/ HTTP/1.1" 200 14440
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /topics/ HTTP/1.1" 200 14636
+"GET /dashboard/ HTTP/1.1" 200 309750
+"GET /knowledge-gaps/ HTTP/1.1" 200 14440
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /topics/ HTTP/1.1" 200 14636
+"GET /dashboard/ HTTP/1.1" 200 309750
+"GET /knowledge-gaps/ HTTP/1.1" 200 14440
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /dashboard/ HTTP/1.1" 200 309750
+"GET /knowledge-gaps/ HTTP/1.1" 200 14440
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /dashboard/ HTTP/1.1" 200 309750
+"GET /knowledge-gaps/ HTTP/1.1" 200 14440
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /dashboard/ HTTP/1.1" 200 309750
+"GET /dashboard/ HTTP/1.1" 200 309880
+"GET /dashboard/ HTTP/1.1" 200 309880
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /knowledge-gaps/ HTTP/1.1" 200 14950
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /dashboard/ HTTP/1.1" 200 309880
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /knowledge-gaps/ HTTP/1.1" 200 14950
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /knowledge-gaps/ HTTP/1.1" 200 14950
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /knowledge-gaps/ HTTP/1.1" 200 14950
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /dashboard/ HTTP/1.1" 200 309880
+"GET / HTTP/1.1" 200 31244
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /dashboard/ HTTP/1.1" 200 309880
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /dashboard/ HTTP/1.1" 200 309880
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /knowledge-gaps/ HTTP/1.1" 200 14950
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET / HTTP/1.1" 200 31244
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /dashboard/ HTTP/1.1" 200 309880
+"GET / HTTP/1.1" 200 31244
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET / HTTP/1.1" 200 34011
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /dashboard/ HTTP/1.1" 200 309880
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /knowledge-gaps/ HTTP/1.1" 200 14950
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /admin/ HTTP/1.1" 302 0
+"GET /admin/login/?next=/admin/ HTTP/1.1" 200 4181
+"GET / HTTP/1.1" 200 34011
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /dashboard/ HTTP/1.1" 200 309880
+"GET /topics/ HTTP/1.1" 200 15146
+"GET / HTTP/1.1" 200 34011
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET / HTTP/1.1" 200 35651
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET / HTTP/1.1" 200 35651
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET / HTTP/1.1" 200 35651
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET / HTTP/1.1" 200 35651
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET / HTTP/1.1" 200 35651
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET / HTTP/1.1" 200 35651
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET / HTTP/1.1" 200 35651
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET /dashboard/ HTTP/1.1" 200 309880
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /knowledge-gaps/ HTTP/1.1" 200 14950
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /admin/ HTTP/1.1" 302 0
+"GET /admin/login/?next=/admin/ HTTP/1.1" 200 4181
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /dashboard/ HTTP/1.1" 200 309880
+"GET / HTTP/1.1" 200 35651
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET /dashboard/ HTTP/1.1" 200 309880
+"GET / HTTP/1.1" 200 35651
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET / HTTP/1.1" 200 35651
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET / HTTP/1.1" 200 35130
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET / HTTP/1.1" 200 35130
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET / HTTP/1.1" 200 35130
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET / HTTP/1.1" 200 35817
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET /dashboard/ HTTP/1.1" 200 309880
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /knowledge-gaps/ HTTP/1.1" 200 14950
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /dashboard/ HTTP/1.1" 200 309880
+"GET / HTTP/1.1" 200 35817
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET /dashboard/ HTTP/1.1" 200 309880
+"GET / HTTP/1.1" 200 35817
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET / HTTP/1.1" 200 45750
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET / HTTP/1.1" 200 46269
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET / HTTP/1.1" 200 46825
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET /dashboard/ HTTP/1.1" 200 309880
+"GET /dashboard/ HTTP/1.1" 200 363160
+"GET / HTTP/1.1" 200 46825
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /knowledge-gaps/ HTTP/1.1" 200 14950
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /dashboard/ HTTP/1.1" 200 363160
+"GET / HTTP/1.1" 200 46825
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET /dashboard/ HTTP/1.1" 200 363160
+"GET /topics/ HTTP/1.1" 200 15146
+"GET / HTTP/1.1" 200 46825
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /knowledge-gaps/ HTTP/1.1" 200 14950
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /dashboard/ HTTP/1.1" 200 363160
+"GET / HTTP/1.1" 200 46825
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET /knowledge-gaps/ HTTP/1.1" 200 14950
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET / HTTP/1.1" 200 46825
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET /dashboard/ HTTP/1.1" 200 363160
+"GET / HTTP/1.1" 200 46825
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET /dashboard/ HTTP/1.1" 200 363160
+"GET / HTTP/1.1" 200 46825
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET /dashboard/ HTTP/1.1" 200 363160
+"GET / HTTP/1.1" 200 46825
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET /dashboard/ HTTP/1.1" 200 363160
+"GET / HTTP/1.1" 200 46825
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET / HTTP/1.1" 200 46825
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET /api/statistics/ HTTP/1.1" 200 339
+"GET / HTTP/1.1" 200 44219
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET / HTTP/1.1" 200 45826
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET / HTTP/1.1" 200 45826
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET /dashboard/ HTTP/1.1" 200 363160
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /knowledge-gaps/ HTTP/1.1" 200 14950
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /admin/ HTTP/1.1" 302 0
+"GET /admin/login/?next=/admin/ HTTP/1.1" 200 4181
+"GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+"GET /static/admin/css/base.css HTTP/1.1" 304 0
+"GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+"GET /static/admin/css/login.css HTTP/1.1" 304 0
+"GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+"GET /static/admin/js/theme.js HTTP/1.1" 304 0
+"GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 45826
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"GET /dashboard/ HTTP/1.1" 200 363160
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /knowledge-gaps/ HTTP/1.1" 200 14950
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 7784
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /dashboard/ HTTP/1.1" 200 363160
+"GET / HTTP/1.1" 200 45826
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4695
+"POST /api/submit/ HTTP/1.1" 201 595
+"POST /api/submit/ HTTP/1.1" 201 843
+"GET /api/queries/?limit=10 HTTP/1.1" 200 5071
+"POST /api/submit/ HTTP/1.1" 201 455
+"GET /api/queries/?limit=10 HTTP/1.1" 200 5066
+"GET /api/queries/?limit=10 HTTP/1.1" 200 5066
+"GET /api/queries/?limit=10 HTTP/1.1" 200 5066
+"POST /api/submit/ HTTP/1.1" 201 422
+"GET /dashboard/ HTTP/1.1" 200 365225
+"GET / HTTP/1.1" 200 47041
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/queries/?limit=10 HTTP/1.1" 200 5102
+"POST /api/submit/ HTTP/1.1" 201 355
+"GET /dashboard/ HTTP/1.1" 200 365698
+"GET / HTTP/1.1" 200 47041
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4946
+"POST /api/submit/ HTTP/1.1" 201 362
+"GET /dashboard/ HTTP/1.1" 200 366299
+"GET / HTTP/1.1" 200 47041
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4906
+"POST /api/submit/ HTTP/1.1" 201 444
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /knowledge-gaps/ HTTP/1.1" 200 14950
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 9146
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /dashboard/ HTTP/1.1" 200 365985
+"GET / HTTP/1.1" 200 47041
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4809
+"POST /api/submit/ HTTP/1.1" 201 399
+"POST /api/submit/ HTTP/1.1" 201 446
+"POST /api/submit/ HTTP/1.1" 201 396
+"POST /api/submit/ HTTP/1.1" 201 433
+"POST /api/submit/ HTTP/1.1" 201 390
+"POST /api/submit/ HTTP/1.1" 201 473
+"POST /api/submit/ HTTP/1.1" 201 382
+"POST /api/submit/ HTTP/1.1" 201 424
+"POST /api/submit/ HTTP/1.1" 201 369
+"POST /api/submit/ HTTP/1.1" 201 428
+"POST /api/submit/ HTTP/1.1" 201 465
+"POST /api/submit/ HTTP/1.1" 201 388
+"POST /api/submit/ HTTP/1.1" 201 395
+"POST /api/submit/ HTTP/1.1" 201 378
+"POST /api/submit/ HTTP/1.1" 201 359
+"POST /api/submit/ HTTP/1.1" 201 423
+"POST /api/submit/ HTTP/1.1" 201 412
+"POST /api/submit/ HTTP/1.1" 201 471
+"POST /api/submit/ HTTP/1.1" 201 479
+"POST /api/submit/ HTTP/1.1" 201 376
+"POST /api/submit/ HTTP/1.1" 201 440
+"POST /api/submit/ HTTP/1.1" 201 373
+"POST /api/submit/ HTTP/1.1" 201 340
+"POST /api/submit/ HTTP/1.1" 201 404
+"POST /api/submit/ HTTP/1.1" 201 340
+"POST /api/submit/ HTTP/1.1" 201 351
+"POST /api/submit/ HTTP/1.1" 201 441
+"GET /dashboard/ HTTP/1.1" 200 367063
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /admin/ HTTP/1.1" 302 0
+"GET /admin/login/?next=/admin/ HTTP/1.1" 200 4181
+/Users/saiakhil/Documents/Thesis/self_learning_llms/self_finetuning_llm/settings.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 47193
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4026
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /finetuning-pipeline/ HTTP/1.1" 200 27302
+"GET /api/model-status/ HTTP/1.1" 200 363
+"POST /finetuning-pipeline/start/ HTTP/1.1" 201 100
+"GET /finetuning-pipeline/status/1/ HTTP/1.1" 200 441
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/document_retrieval_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/workflow.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/workflow.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/workflow.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/workflow.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/knowledge_gap_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/knowledge_gap_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/knowledge_gap_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/document_retrieval_agent.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/workflow.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 47193
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4026
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /finetuning-pipeline/ HTTP/1.1" 200 27302
+"POST /finetuning-pipeline/start/ HTTP/1.1" 201 100
+"GET /finetuning-pipeline/status/2/ HTTP/1.1" 200 392
+"GET /finetuning-pipeline/status/2/ HTTP/1.1" 200 392
+"GET /finetuning-pipeline/status/2/ HTTP/1.1" 200 392
+"GET /finetuning-pipeline/status/2/ HTTP/1.1" 200 392
+"GET /finetuning-pipeline/status/2/ HTTP/1.1" 200 392
+"GET /finetuning-pipeline/status/2/ HTTP/1.1" 200 3201
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/views.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/urls.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/document_retrieval_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/qa_generation_agent.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 47193
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4026
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /finetuning-pipeline/ HTTP/1.1" 200 47699
+"POST /finetuning-pipeline/start/ HTTP/1.1" 201 100
+"POST /finetuning-pipeline/execute/3/analyze_knowledge_gaps/ HTTP/1.1" 202 119
+"GET /finetuning-pipeline/status/3/ HTTP/1.1" 200 392
+"GET /finetuning-pipeline/status/3/ HTTP/1.1" 200 994
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/qa_generation_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/self_finetuning_llm/urls.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 47193
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4026
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"POST /api/submit/ HTTP/1.1" 201 376
+"GET /dashboard/ HTTP/1.1" 200 366935
+"GET /knowledge-gaps/ HTTP/1.1" 200 14950
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10610
+"GET /knowledge-gaps/ HTTP/1.1" 200 14950
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10610
+"GET / HTTP/1.1" 200 47193
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3931
+"GET /finetuning-pipeline/ HTTP/1.1" 200 50134
+"POST /finetuning-pipeline/start/ HTTP/1.1" 201 100
+"GET / HTTP/1.1" 200 47193
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3931
+"GET /dashboard/ HTTP/1.1" 200 366935
+"GET /topics/ HTTP/1.1" 200 15146
+"GET / HTTP/1.1" 200 47193
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3931
+"GET /dashboard/ HTTP/1.1" 200 366935
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /knowledge-gaps/ HTTP/1.1" 200 14950
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10610
+"GET / HTTP/1.1" 200 47193
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3931
+"GET /finetuning-pipeline/ HTTP/1.1" 200 50134
+"POST /finetuning-pipeline/start/ HTTP/1.1" 201 100
+"POST /finetuning-pipeline/execute/5/analyze_knowledge_gaps/ HTTP/1.1" 202 119
+"GET /finetuning-pipeline/status/5/ HTTP/1.1" 200 392
+"GET /finetuning-pipeline/status/5/ HTTP/1.1" 200 993
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 47193
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3931
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /finetuning-pipeline/ HTTP/1.1" 200 52172
+"POST /finetuning-pipeline/start/ HTTP/1.1" 201 99
+"POST /finetuning-pipeline/execute/6/analyze_knowledge_gaps/ HTTP/1.1" 202 119
+"GET /finetuning-pipeline/status/6/ HTTP/1.1" 200 391
+"GET /finetuning-pipeline/status/6/ HTTP/1.1" 200 993
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/knowledge_gap_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/knowledge_gap_agent.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /finetuning-pipeline/ HTTP/1.1" 200 52172
+"POST /finetuning-pipeline/start/ HTTP/1.1" 201 99
+"POST /finetuning-pipeline/execute/7/analyze_knowledge_gaps/ HTTP/1.1" 202 119
+"GET /finetuning-pipeline/status/7/ HTTP/1.1" 200 391
+"GET /finetuning-pipeline/status/7/ HTTP/1.1" 200 1428
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 47193
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3931
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /finetuning-pipeline/ HTTP/1.1" 200 55680
+"GET / HTTP/1.1" 200 47193
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3931
+"GET /knowledge-gaps/ HTTP/1.1" 200 14950
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10610
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /dashboard/ HTTP/1.1" 200 366935
+"GET / HTTP/1.1" 200 47193
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3931
+"GET /finetuning-pipeline/ HTTP/1.1" 200 55680
+"POST /finetuning-pipeline/start/ HTTP/1.1" 201 99
+"POST /finetuning-pipeline/execute/8/analyze_knowledge_gaps/ HTTP/1.1" 202 119
+"GET /finetuning-pipeline/status/8/ HTTP/1.1" 200 391
+"GET /finetuning-pipeline/status/8/ HTTP/1.1" 200 1295
+"POST /finetuning-pipeline/execute/8/retrieve_documents/ HTTP/1.1" 202 111
+"GET /finetuning-pipeline/status/8/ HTTP/1.1" 200 4790
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/views.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/urls.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 47193
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3931
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /finetuning-pipeline/ HTTP/1.1" 200 10338
+"GET /api/model-status/ HTTP/1.1" 200 361
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/ HTTP/1.1" 200 10619
+"GET /finetuning-pipeline/ HTTP/1.1" 200 10338
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/ HTTP/1.1" 200 10627
+"GET /finetuning-pipeline/ HTTP/1.1" 200 10338
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 47193
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3931
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /finetuning-pipeline/ HTTP/1.1" 200 10338
+"GET /api/model-status/ HTTP/1.1" 200 363
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/ HTTP/1.1" 200 10627
+"GET /finetuning-pipeline/ HTTP/1.1" 200 12806
+"GET /finetuning-pipeline/ HTTP/1.1" 200 12806
+"GET / HTTP/1.1" 200 47193
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3931
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /finetuning-pipeline/ HTTP/1.1" 200 12806
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=9 HTTP/1.1" 200 17782
+"POST /finetuning-pipeline/execute/9/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=9&executing=analyze_knowledge_gaps HTTP/1.1" 200 18083
+"GET /finetuning-pipeline/?pipeline_id=9&executing=analyze_knowledge_gaps HTTP/1.1" 200 19456
+"GET /finetuning-pipeline/?pipeline_id=9&executing=analyze_knowledge_gaps HTTP/1.1" 200 19456
+"POST /finetuning-pipeline/execute/9/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=9&executing=retrieve_documents HTTP/1.1" 200 21048
+"GET /finetuning-pipeline/?pipeline_id=9&executing=retrieve_documents HTTP/1.1" 200 20724
+"GET /finetuning-pipeline/?pipeline_id=9&executing=retrieve_documents HTTP/1.1" 200 20724
+"GET /finetuning-pipeline/?pipeline_id=9&executing=retrieve_documents HTTP/1.1" 200 20724
+"GET /finetuning-pipeline/?pipeline_id=9&executing=retrieve_documents HTTP/1.1" 200 20724
+"GET /finetuning-pipeline/?pipeline_id=9&executing=retrieve_documents HTTP/1.1" 200 20724
+"GET /finetuning-pipeline/?pipeline_id=9&executing=retrieve_documents HTTP/1.1" 200 20724
+"POST /finetuning-pipeline/execute/9/generate_qa_pairs/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21642
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"GET /finetuning-pipeline/?pipeline_id=9&executing=generate_qa_pairs HTTP/1.1" 200 21319
+"POST /finetuning-pipeline/cancel/9/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=9 HTTP/1.1" 200 21362
+"POST /finetuning-pipeline/cancel/9/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=9 HTTP/1.1" 200 21362
+"GET /finetuning-pipeline/ HTTP/1.1" 200 12806
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=10 HTTP/1.1" 200 17786
+"POST /finetuning-pipeline/execute/10/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=10&executing=analyze_knowledge_gaps HTTP/1.1" 200 18086
+"GET /finetuning-pipeline/?pipeline_id=10&executing=analyze_knowledge_gaps HTTP/1.1" 200 19448
+"GET /finetuning-pipeline/?pipeline_id=10&executing=analyze_knowledge_gaps HTTP/1.1" 200 19448
+"GET /finetuning-pipeline/?pipeline_id=10&executing=analyze_knowledge_gaps HTTP/1.1" 200 19448
+"GET /finetuning-pipeline/?pipeline_id=10&executing=analyze_knowledge_gaps HTTP/1.1" 200 19448
+"GET /finetuning-pipeline/?pipeline_id=10&executing=analyze_knowledge_gaps HTTP/1.1" 200 19448
+"POST /finetuning-pipeline/execute/10/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 21050
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/document_retrieval_agent.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /finetuning-pipeline/?pipeline_id=10&executing=retrieve_documents HTTP/1.1" 200 20726
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/document_retrieval_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/document_retrieval_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/document_retrieval_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/qa_generation_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/document_retrieval_agent.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 47193
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3931
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 361
+"POST /api/submit/ HTTP/1.1" 201 384
+"GET /dashboard/ HTTP/1.1" 200 366842
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /knowledge-gaps/ HTTP/1.1" 200 14950
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /knowledge-gaps/ HTTP/1.1" 200 14950
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET / HTTP/1.1" 200 47193
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3836
+"GET /finetuning-pipeline/ HTTP/1.1" 200 14027
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=11 HTTP/1.1" 200 19007
+"POST /finetuning-pipeline/execute/11/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=11&executing=analyze_knowledge_gaps HTTP/1.1" 200 19307
+"GET /finetuning-pipeline/?pipeline_id=11&executing=analyze_knowledge_gaps HTTP/1.1" 200 20612
+"GET /finetuning-pipeline/?pipeline_id=11&executing=analyze_knowledge_gaps HTTP/1.1" 200 20612
+"GET /finetuning-pipeline/?pipeline_id=11&executing=analyze_knowledge_gaps HTTP/1.1" 200 20612
+"GET /finetuning-pipeline/?pipeline_id=11&executing=analyze_knowledge_gaps HTTP/1.1" 200 20612
+"POST /finetuning-pipeline/execute/11/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=11&executing=retrieve_documents HTTP/1.1" 200 20930
+"GET /finetuning-pipeline/?pipeline_id=11&executing=retrieve_documents HTTP/1.1" 200 23425
+"GET /finetuning-pipeline/?pipeline_id=11&executing=retrieve_documents HTTP/1.1" 200 23425
+"GET /finetuning-pipeline/?pipeline_id=11&executing=retrieve_documents HTTP/1.1" 200 23425
+"GET /finetuning-pipeline/?pipeline_id=11&executing=retrieve_documents HTTP/1.1" 200 23425
+"GET /finetuning-pipeline/?pipeline_id=11&executing=retrieve_documents HTTP/1.1" 200 23425
+"GET /finetuning-pipeline/?pipeline_id=11&executing=retrieve_documents HTTP/1.1" 200 23425
+"GET /finetuning-pipeline/?pipeline_id=11&executing=retrieve_documents HTTP/1.1" 200 23425
+"GET /finetuning-pipeline/?pipeline_id=11&executing=retrieve_documents HTTP/1.1" 200 23425
+"GET /finetuning-pipeline/?pipeline_id=11&executing=retrieve_documents HTTP/1.1" 200 23425
+"GET /finetuning-pipeline/?pipeline_id=11&executing=retrieve_documents HTTP/1.1" 200 23425
+"GET /finetuning-pipeline/?pipeline_id=11&executing=retrieve_documents HTTP/1.1" 200 23425
+"GET /finetuning-pipeline/?pipeline_id=11&executing=retrieve_documents HTTP/1.1" 200 23425
+"GET /finetuning-pipeline/?pipeline_id=11&executing=retrieve_documents HTTP/1.1" 200 23425
+"GET /finetuning-pipeline/?pipeline_id=11&executing=retrieve_documents HTTP/1.1" 200 23425
+"GET /finetuning-pipeline/?pipeline_id=11&executing=retrieve_documents HTTP/1.1" 200 23425
+"GET /finetuning-pipeline/?pipeline_id=11&executing=retrieve_documents HTTP/1.1" 200 23425
+"GET /finetuning-pipeline/?pipeline_id=11&executing=retrieve_documents HTTP/1.1" 200 23425
+"GET /finetuning-pipeline/?pipeline_id=11&executing=retrieve_documents HTTP/1.1" 200 23425
+"GET /finetuning-pipeline/?pipeline_id=11&executing=retrieve_documents HTTP/1.1" 200 23425
+"GET /finetuning-pipeline/?pipeline_id=11&executing=retrieve_documents HTTP/1.1" 200 23425
+"GET /finetuning-pipeline/?pipeline_id=11&executing=retrieve_documents HTTP/1.1" 200 23425
+"GET /finetuning-pipeline/?pipeline_id=11&executing=retrieve_documents HTTP/1.1" 200 23425
+"GET /finetuning-pipeline/?pipeline_id=11&executing=retrieve_documents HTTP/1.1" 200 23425
+"POST /finetuning-pipeline/execute/11/generate_qa_pairs/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 23745
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=11&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET / HTTP/1.1" 200 47193
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3836
+"GET /finetuning-pipeline/ HTTP/1.1" 200 14027
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=12 HTTP/1.1" 200 19007
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 47193
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3836
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 5624
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /dashboard/ HTTP/1.1" 200 366842
+"GET /topics/ HTTP/1.1" 200 15146
+"GET /dashboard/ HTTP/1.1" 200 366842
+Internal Server Error: /knowledge-gaps/
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py", line 319, in knowledge_gaps_page
+    return render(request, 'query_system/knowledge_gaps.html')
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: query_system/knowledge_gaps.html
+"GET /knowledge-gaps/ HTTP/1.1" 500 85707
+"GET /topics/ HTTP/1.1" 200 15146
+Internal Server Error: /knowledge-gaps/
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py", line 319, in knowledge_gaps_page
+    return render(request, 'query_system/knowledge_gaps.html')
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: query_system/knowledge_gaps.html
+"GET /knowledge-gaps/ HTTP/1.1" 500 85704
+Internal Server Error: /knowledge-gaps/
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py", line 319, in knowledge_gaps_page
+    return render(request, 'query_system/knowledge_gaps.html')
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: query_system/knowledge_gaps.html
+"GET /knowledge-gaps/ HTTP/1.1" 500 85704
+"GET / HTTP/1.1" 200 47193
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3836
+"GET /finetuning-pipeline/ HTTP/1.1" 200 14027
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=13 HTTP/1.1" 200 19007
+"POST /finetuning-pipeline/execute/13/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=13&executing=analyze_knowledge_gaps HTTP/1.1" 200 19307
+"GET /finetuning-pipeline/?pipeline_id=13&executing=analyze_knowledge_gaps HTTP/1.1" 200 20592
+"GET /finetuning-pipeline/?pipeline_id=13&executing=analyze_knowledge_gaps HTTP/1.1" 200 20592
+"GET /finetuning-pipeline/?pipeline_id=13&executing=analyze_knowledge_gaps HTTP/1.1" 200 20592
+"GET /finetuning-pipeline/?pipeline_id=13&executing=analyze_knowledge_gaps HTTP/1.1" 200 20592
+"GET /finetuning-pipeline/?pipeline_id=13&executing=analyze_knowledge_gaps HTTP/1.1" 200 20592
+"GET /finetuning-pipeline/?pipeline_id=13&executing=analyze_knowledge_gaps HTTP/1.1" 200 20592
+"GET /finetuning-pipeline/?pipeline_id=13&executing=analyze_knowledge_gaps HTTP/1.1" 200 20592
+"GET /finetuning-pipeline/?pipeline_id=13&executing=analyze_knowledge_gaps HTTP/1.1" 200 20592
+"GET /finetuning-pipeline/?pipeline_id=13&executing=analyze_knowledge_gaps HTTP/1.1" 200 20592
+"GET /finetuning-pipeline/?pipeline_id=13&executing=analyze_knowledge_gaps HTTP/1.1" 200 20592
+"GET /finetuning-pipeline/?pipeline_id=13&executing=analyze_knowledge_gaps HTTP/1.1" 200 20592
+"POST /finetuning-pipeline/execute/13/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=13&executing=retrieve_documents HTTP/1.1" 200 20910
+"GET /finetuning-pipeline/?pipeline_id=13&executing=retrieve_documents HTTP/1.1" 200 23406
+"GET /finetuning-pipeline/?pipeline_id=13&executing=retrieve_documents HTTP/1.1" 200 23406
+"GET /finetuning-pipeline/?pipeline_id=13&executing=retrieve_documents HTTP/1.1" 200 23406
+"GET /finetuning-pipeline/?pipeline_id=13&executing=retrieve_documents HTTP/1.1" 200 23406
+"GET /finetuning-pipeline/?pipeline_id=13&executing=retrieve_documents HTTP/1.1" 200 23406
+"POST /finetuning-pipeline/execute/13/generate_qa_pairs/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 23726
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+"GET /finetuning-pipeline/?pipeline_id=13&executing=generate_qa_pairs HTTP/1.1" 200 24245
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 47193
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3836
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 5624
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /dashboard/ HTTP/1.1" 200 366842
+"GET /topics/ HTTP/1.1" 200 15146
+Internal Server Error: /knowledge-gaps/
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py", line 319, in knowledge_gaps_page
+    return render(request, 'query_system/knowledge_gaps.html')
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: query_system/knowledge_gaps.html
+"GET /knowledge-gaps/ HTTP/1.1" 500 85772
+Internal Server Error: /knowledge-gaps/
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py", line 319, in knowledge_gaps_page
+    return render(request, 'query_system/knowledge_gaps.html')
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: query_system/knowledge_gaps.html
+"GET /knowledge-gaps/ HTTP/1.1" 500 85772
+"GET /admin/ HTTP/1.1" 302 0
+"GET /admin/login/?next=/admin/ HTTP/1.1" 200 4181
+"GET /static/admin/css/dark_mode.css HTTP/1.1" 304 0
+"GET /static/admin/css/nav_sidebar.css HTTP/1.1" 304 0
+"GET /static/admin/js/theme.js HTTP/1.1" 304 0
+"GET /static/admin/css/base.css HTTP/1.1" 304 0
+"GET /static/admin/css/responsive.css HTTP/1.1" 304 0
+"GET /static/admin/css/login.css HTTP/1.1" 304 0
+"GET /static/admin/js/nav_sidebar.js HTTP/1.1" 304 0
+"GET / HTTP/1.1" 200 47193
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3836
+"GET / HTTP/1.1" 200 47193
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3836
+"GET /dashboard/ HTTP/1.1" 200 366842
+"GET /topics/ HTTP/1.1" 200 15146
+Internal Server Error: /knowledge-gaps/
+Traceback (most recent call last):
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py", line 319, in knowledge_gaps_page
+    return render(request, 'query_system/knowledge_gaps.html')
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/django/template/loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: query_system/knowledge_gaps.html
+"GET /knowledge-gaps/ HTTP/1.1" 500 85772
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/urls.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/models.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /knowledge-gaps/ HTTP/1.1" 200 12096
+"GET /dashboard/ HTTP/1.1" 200 367030
+"GET /topics/ HTTP/1.1" 200 15334
+"GET /finetuning-pipeline/ HTTP/1.1" 200 14027
+"GET /knowledge-gaps/ HTTP/1.1" 200 12096
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /topics/ HTTP/1.1" 200 15334
+"GET /dashboard/ HTTP/1.1" 200 367030
+"GET / HTTP/1.1" 200 47193
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3836
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /topics/ HTTP/1.1" 200 15334
+"GET /knowledge-gaps/ HTTP/1.1" 200 12096
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /finetuning-pipeline/ HTTP/1.1" 200 14027
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET / HTTP/1.1" 200 47193
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3836
+"GET /finetuning-pipeline/ HTTP/1.1" 200 14027
+"GET /knowledge-gaps/ HTTP/1.1" 200 12096
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET / HTTP/1.1" 200 47193
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3836
+"GET /finetuning-pipeline/ HTTP/1.1" 200 14027
+"GET /knowledge-gaps/ HTTP/1.1" 200 11009
+"GET /finetuning-pipeline/ HTTP/1.1" 200 14027
+"GET /knowledge-gaps/ HTTP/1.1" 200 11009
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /finetuning-pipeline/ HTTP/1.1" 200 14027
+"GET /topics/ HTTP/1.1" 200 15334
+"GET /dashboard/ HTTP/1.1" 200 367030
+"GET / HTTP/1.1" 200 47193
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3836
+"GET /dashboard/ HTTP/1.1" 200 367030
+"GET /topics/ HTTP/1.1" 200 15334
+"GET /knowledge-gaps/ HTTP/1.1" 200 11009
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /finetuning-pipeline/ HTTP/1.1" 200 14027
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/qa_generation_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/qa_generation_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/qa_generation_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/qa_generation_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/qa_generation_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/qa_generation_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/qa_generation_agent.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /finetuning-pipeline/ HTTP/1.1" 200 14027
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=14 HTTP/1.1" 200 19007
+"POST /finetuning-pipeline/execute/14/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=14&executing=analyze_knowledge_gaps HTTP/1.1" 200 19307
+"GET /finetuning-pipeline/?pipeline_id=14&executing=analyze_knowledge_gaps HTTP/1.1" 200 20611
+"GET /finetuning-pipeline/?pipeline_id=14&executing=analyze_knowledge_gaps HTTP/1.1" 200 20611
+"GET /finetuning-pipeline/?pipeline_id=14&executing=analyze_knowledge_gaps HTTP/1.1" 200 20611
+"POST /finetuning-pipeline/execute/14/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=14&executing=retrieve_documents HTTP/1.1" 200 20929
+"GET /finetuning-pipeline/?pipeline_id=14&executing=retrieve_documents HTTP/1.1" 200 23425
+"GET /finetuning-pipeline/?pipeline_id=14&executing=retrieve_documents HTTP/1.1" 200 23425
+"GET /finetuning-pipeline/?pipeline_id=14&executing=retrieve_documents HTTP/1.1" 200 23425
+"POST /finetuning-pipeline/execute/14/generate_qa_pairs/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 23745
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/qa_generation_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/qa_generation_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/qa_generation_agent.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/ HTTP/1.1" 200 14027
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/qa_generation_agent.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /finetuning-pipeline/?pipeline_id=14&executing=generate_qa_pairs HTTP/1.1" 200 24264
+"POST /finetuning-pipeline/cancel/14/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=14 HTTP/1.1" 200 24307
+"GET /finetuning-pipeline/ HTTP/1.1" 200 14027
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=15 HTTP/1.1" 200 19007
+"POST /finetuning-pipeline/execute/15/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=15&executing=analyze_knowledge_gaps HTTP/1.1" 200 19307
+"GET /finetuning-pipeline/?pipeline_id=15&executing=analyze_knowledge_gaps HTTP/1.1" 200 18979
+"GET /finetuning-pipeline/?pipeline_id=15&executing=analyze_knowledge_gaps HTTP/1.1" 200 20737
+"GET /finetuning-pipeline/?pipeline_id=15&executing=analyze_knowledge_gaps HTTP/1.1" 200 20737
+"GET /finetuning-pipeline/?pipeline_id=15&executing=analyze_knowledge_gaps HTTP/1.1" 200 20737
+"POST /finetuning-pipeline/execute/15/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=15&executing=retrieve_documents HTTP/1.1" 200 21055
+"GET /finetuning-pipeline/?pipeline_id=15&executing=retrieve_documents HTTP/1.1" 200 23551
+"GET /finetuning-pipeline/?pipeline_id=15&executing=retrieve_documents HTTP/1.1" 200 23551
+"POST /finetuning-pipeline/execute/15/generate_qa_pairs/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 23871
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 23548
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 23548
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 23548
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34558
+"GET /finetuning-pipeline/?pipeline_id=15&executing=generate_qa_pairs HTTP/1.1" 200 34561
+"POST /finetuning-pipeline/cancel/15/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=15 HTTP/1.1" 200 41152
+"GET /finetuning-pipeline/ HTTP/1.1" 200 20578
+"GET /finetuning-pipeline/?pipeline_id=15 HTTP/1.1" 200 40852
+"GET /finetuning-pipeline/?pipeline_id=15 HTTP/1.1" 200 40852
+"GET /finetuning-pipeline/?pipeline_id=15 HTTP/1.1" 200 40852
+"GET /finetuning-pipeline/?pipeline_id=15 HTTP/1.1" 200 40852
+"GET / HTTP/1.1" 200 47193
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3836
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /finetuning-pipeline/ HTTP/1.1" 200 20578
+"GET /api/model-status/ HTTP/1.1" 200 362
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=16 HTTP/1.1" 200 25558
+"POST /finetuning-pipeline/execute/16/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=16&executing=analyze_knowledge_gaps HTTP/1.1" 200 25596
+"POST /finetuning-pipeline/execute/16/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=16&executing=analyze_knowledge_gaps HTTP/1.1" 200 27240
+"POST /finetuning-pipeline/execute/16/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=16 HTTP/1.1" 200 27239
+"POST /finetuning-pipeline/execute/16/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=16&executing=retrieve_documents HTTP/1.1" 200 27098
+"POST /finetuning-pipeline/execute/16/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=16&executing=retrieve_documents HTTP/1.1" 200 29915
+"POST /finetuning-pipeline/execute/16/generate_qa_pairs/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=16&executing=generate_qa_pairs HTTP/1.1" 200 29915
+"POST /finetuning-pipeline/execute/16/generate_qa_pairs/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=16&executing=generate_qa_pairs HTTP/1.1" 200 41037
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29307
+"GET /finetuning-pipeline/?pipeline_id=16&executing=generate_qa_pairs HTTP/1.1" 200 49647
+"GET / HTTP/1.1" 200 47193
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3836
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29307
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=17 HTTP/1.1" 200 34287
+"POST /finetuning-pipeline/execute/17/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=17&executing=analyze_knowledge_gaps HTTP/1.1" 200 34325
+"POST /finetuning-pipeline/execute/17/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=17&executing=analyze_knowledge_gaps HTTP/1.1" 200 35923
+"POST /finetuning-pipeline/execute/17/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=17&executing=retrieve_documents HTTP/1.1" 200 35952
+"POST /finetuning-pipeline/execute/17/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=17&executing=retrieve_documents HTTP/1.1" 200 38770
+"POST /finetuning-pipeline/execute/17/generate_qa_pairs/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=17&executing=generate_qa_pairs HTTP/1.1" 200 38769
+"POST /finetuning-pipeline/execute/17/generate_qa_pairs/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=17 HTTP/1.1" 200 38773
+"POST /finetuning-pipeline/execute/17/generate_qa_pairs/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=17&executing=generate_qa_pairs HTTP/1.1" 200 49681
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /finetuning-pipeline/ HTTP/1.1" 200 32025
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 47193
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3836
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /knowledge-gaps/ HTTP/1.1" 200 11009
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /finetuning-pipeline/ HTTP/1.1" 200 32025
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=18 HTTP/1.1" 200 37005
+"POST /finetuning-pipeline/execute/18/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=18&executing=analyze_knowledge_gaps HTTP/1.1" 200 37043
+"POST /finetuning-pipeline/execute/18/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=18&executing=analyze_knowledge_gaps HTTP/1.1" 200 38664
+"POST /finetuning-pipeline/execute/18/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=18&executing=retrieve_documents HTTP/1.1" 200 38627
+"POST /finetuning-pipeline/execute/18/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=18&executing=retrieve_documents HTTP/1.1" 200 41445
+"POST /finetuning-pipeline/execute/18/generate_qa_pairs/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=18&executing=generate_qa_pairs HTTP/1.1" 200 41444
+"POST /finetuning-pipeline/execute/18/generate_qa_pairs/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=18&executing=generate_qa_pairs HTTP/1.1" 200 52981
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /finetuning-pipeline/ HTTP/1.1" 200 38489
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 47193
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3836
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /finetuning-pipeline/ HTTP/1.1" 200 38489
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=19 HTTP/1.1" 200 43469
+"POST /finetuning-pipeline/execute/19/analyze_knowledge_gaps/ HTTP/1.1" 200 137
+"GET /finetuning-pipeline/?pipeline_id=19 HTTP/1.1" 200 43179
+"POST /finetuning-pipeline/execute/19/analyze_knowledge_gaps/ HTTP/1.1" 200 137
+"GET /finetuning-pipeline/?pipeline_id=19 HTTP/1.1" 200 44854
+"GET /finetuning-pipeline/?pipeline_id=19 HTTP/1.1" 200 44854
+"GET /finetuning-pipeline/?pipeline_id=19 HTTP/1.1" 200 44854
+"GET /finetuning-pipeline/?pipeline_id=19 HTTP/1.1" 200 44854
+"GET /finetuning-pipeline/?pipeline_id=19 HTTP/1.1" 200 44854
+"GET /finetuning-pipeline/?pipeline_id=19 HTTP/1.1" 200 44854
+"GET /finetuning-pipeline/?pipeline_id=19 HTTP/1.1" 200 44854
+"GET /finetuning-pipeline/?pipeline_id=19 HTTP/1.1" 200 44854
+"GET /finetuning-pipeline/?pipeline_id=19 HTTP/1.1" 200 44854
+"GET /finetuning-pipeline/?pipeline_id=19 HTTP/1.1" 200 44854
+"GET /finetuning-pipeline/?pipeline_id=19 HTTP/1.1" 200 44854
+"GET /finetuning-pipeline/?pipeline_id=19 HTTP/1.1" 200 44854
+"GET /finetuning-pipeline/?pipeline_id=19 HTTP/1.1" 200 44854
+"GET /finetuning-pipeline/?pipeline_id=19 HTTP/1.1" 200 44854
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/knowledge_gap_agent.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 47193
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3836
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /finetuning-pipeline/ HTTP/1.1" 200 32025
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET / HTTP/1.1" 200 47193
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3836
+"GET /finetuning-pipeline/ HTTP/1.1" 200 32025
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=20 HTTP/1.1" 200 37005
+"POST /finetuning-pipeline/execute/20/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=20&executing=analyze_knowledge_gaps HTTP/1.1" 200 37043
+"POST /finetuning-pipeline/execute/20/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=20&executing=analyze_knowledge_gaps HTTP/1.1" 200 38641
+"POST /finetuning-pipeline/execute/20/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=20&executing=retrieve_documents HTTP/1.1" 200 38719
+"POST /finetuning-pipeline/execute/20/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=20&executing=retrieve_documents HTTP/1.1" 200 41537
+"POST /finetuning-pipeline/cancel/20/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=20 HTTP/1.1" 200 41515
+"GET /finetuning-pipeline/ HTTP/1.1" 200 32025
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=21 HTTP/1.1" 200 37005
+"POST /finetuning-pipeline/execute/21/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=21&executing=analyze_knowledge_gaps HTTP/1.1" 200 37043
+"POST /finetuning-pipeline/execute/21/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=21&executing=analyze_knowledge_gaps HTTP/1.1" 200 38670
+"POST /finetuning-pipeline/execute/21/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=21&executing=retrieve_documents HTTP/1.1" 200 38620
+"POST /finetuning-pipeline/execute/21/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=21&executing=retrieve_documents HTTP/1.1" 200 41438
+"POST /finetuning-pipeline/execute/21/generate_qa_pairs/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=21&executing=generate_qa_pairs HTTP/1.1" 200 41437
+"POST /finetuning-pipeline/execute/21/generate_qa_pairs/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=21&executing=generate_qa_pairs HTTP/1.1" 200 52485
+"POST /finetuning-pipeline/execute/21/finetune_model/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=21&executing=finetune_model HTTP/1.1" 200 52325
+"POST /finetuning-pipeline/execute/21/finetune_model/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=21&executing=finetune_model HTTP/1.1" 200 52728
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 47193
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3836
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 5624
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"POST /api/submit/ HTTP/1.1" 201 514
+"GET /dashboard/ HTTP/1.1" 200 367764
+"GET / HTTP/1.1" 200 47193
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3974
+"GET /dashboard/ HTTP/1.1" 200 367764
+"GET /topics/ HTTP/1.1" 200 15334
+"GET /knowledge-gaps/ HTTP/1.1" 200 11009
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /topics/ HTTP/1.1" 200 15334
+"GET /dashboard/ HTTP/1.1" 200 367764
+"GET /knowledge-gaps/ HTTP/1.1" 200 11009
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /finetuning-pipeline/ HTTP/1.1" 200 32025
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=22 HTTP/1.1" 200 37005
+"POST /finetuning-pipeline/execute/22/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=22&executing=analyze_knowledge_gaps HTTP/1.1" 200 37043
+"POST /finetuning-pipeline/execute/22/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=22&executing=analyze_knowledge_gaps HTTP/1.1" 200 38115
+"POST /finetuning-pipeline/execute/22/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=22&executing=retrieve_documents HTTP/1.1" 200 38111
+"POST /finetuning-pipeline/execute/22/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=22&executing=retrieve_documents HTTP/1.1" 200 40929
+"POST /finetuning-pipeline/execute/22/generate_qa_pairs/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=22&executing=generate_qa_pairs HTTP/1.1" 200 40928
+"POST /finetuning-pipeline/execute/22/generate_qa_pairs/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=22&executing=generate_qa_pairs HTTP/1.1" 200 41513
+"GET /finetuning-pipeline/?pipeline_id=22&executing=generate_qa_pairs HTTP/1.1" 200 41446
+"GET /finetuning-pipeline/?pipeline_id=22&executing=generate_qa_pairs HTTP/1.1" 200 41446
+"GET / HTTP/1.1" 200 47193
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3974
+"GET /knowledge-gaps/ HTTP/1.1" 200 11009
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /finetuning-pipeline/ HTTP/1.1" 200 32025
+"GET / HTTP/1.1" 200 47193
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 363
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3974
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 47193
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3974
+"GET /api/available-models/ HTTP/1.1" 200 767
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 5624
+"GET /finetuning-pipeline/ HTTP/1.1" 200 32025
+"GET /api/model-status/ HTTP/1.1" 200 363
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=23 HTTP/1.1" 200 36997
+"POST /finetuning-pipeline/23/execute/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=23&executing=analyze_knowledge_gaps HTTP/1.1" 200 37035
+"POST /finetuning-pipeline/23/execute/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=23&executing=analyze_knowledge_gaps HTTP/1.1" 200 38107
+"POST /finetuning-pipeline/23/execute/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=23&executing=retrieve_documents HTTP/1.1" 200 38103
+"POST /finetuning-pipeline/23/execute/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=23&executing=retrieve_documents HTTP/1.1" 200 39804
+"POST /finetuning-pipeline/23/execute/generate_qa_pairs/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=23&executing=generate_qa_pairs HTTP/1.1" 200 39803
+"POST /finetuning-pipeline/23/execute/generate_qa_pairs/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=23&executing=generate_qa_pairs HTTP/1.1" 200 40388
+"GET /finetuning-pipeline/?pipeline_id=23&executing=generate_qa_pairs HTTP/1.1" 200 40065
+"GET /finetuning-pipeline/?pipeline_id=23&executing=generate_qa_pairs HTTP/1.1" 200 40322
+"GET /finetuning-pipeline/?pipeline_id=23&executing=generate_qa_pairs HTTP/1.1" 200 40322
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/qa_generation_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/gemini_evaluator.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/finetuning_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/finetuning_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/finetuning_agent.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/numpy/__init__.py changed, reloading.
+Watching for file changes with StatReloader
+/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/numpy/_typing/_scalars.py changed, reloading.
+Watching for file changes with StatReloader
+/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/sklearn/utils/metadata_routing.py changed, reloading.
+Watching for file changes with StatReloader
+/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/urllib3/util/url.py changed, reloading.
+Watching for file changes with StatReloader
+/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/transformers/models/m2m_100/__init__.py changed, reloading.
+Watching for file changes with StatReloader
+/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/mpmath/calculus/quadrature.py changed, reloading.
+Watching for file changes with StatReloader
+/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/yaml/resolver.py changed, reloading.
+Watching for file changes with StatReloader
+/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/charset_normalizer/models.py changed, reloading.
+Watching for file changes with StatReloader
+/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/torch/ao/nn/quantized/modules/rnn.py changed, reloading.
+Watching for file changes with StatReloader
+/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/urllib3/util/request.py changed, reloading.
+Watching for file changes with StatReloader
+/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/torch/_custom_ops.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+/opt/anaconda3/envs/self_finetuning_llm/lib/python3.10/site-packages/langchain_core/messages/chat.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 47193
+"GET /finetuning-pipeline/ HTTP/1.1" 200 32025
+Not Found: /query/
+"GET /query/ HTTP/1.1" 404 5609
+"GET / HTTP/1.1" 200 47193
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3974
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /dashboard/ HTTP/1.1" 200 367764
+"GET /topics/ HTTP/1.1" 200 15334
+"GET /knowledge-gaps/ HTTP/1.1" 200 11009
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /finetuning-pipeline/ HTTP/1.1" 200 32025
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=24 HTTP/1.1" 200 37005
+"POST /finetuning-pipeline/24/execute/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=24&executing=analyze_knowledge_gaps HTTP/1.1" 200 37043
+"POST /finetuning-pipeline/24/execute/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=24&executing=analyze_knowledge_gaps HTTP/1.1" 200 38115
+"GET /finetuning-pipeline/api/24/status/ HTTP/1.1" 200 996
+"GET /finetuning-pipeline/?pipeline_id=24&executing=analyze_knowledge_gaps HTTP/1.1" 200 34741
+"POST /finetuning-pipeline/24/cancel/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=24 HTTP/1.1" 200 35041
+"GET /finetuning-pipeline/ HTTP/1.1" 200 28647
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=25 HTTP/1.1" 200 33957
+"POST /finetuning-pipeline/25/execute/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=25&executing=analyze_knowledge_gaps HTTP/1.1" 200 33995
+"POST /finetuning-pipeline/25/execute/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=25&executing=analyze_knowledge_gaps HTTP/1.1" 200 35067
+"POST /finetuning-pipeline/25/execute/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=25&executing=retrieve_documents HTTP/1.1" 200 35063
+"POST /finetuning-pipeline/25/execute/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=25&executing=retrieve_documents HTTP/1.1" 200 36764
+"GET /finetuning-pipeline/ HTTP/1.1" 200 26616
+"POST /finetuning-pipeline/25/cancel/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=25 HTTP/1.1" 200 34700
+"GET / HTTP/1.1" 200 47193
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3974
+"GET / HTTP/1.1" 200 47193
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3974
+"GET /knowledge-gaps/ HTTP/1.1" 200 11009
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /topics/ HTTP/1.1" 200 15334
+"GET /dashboard/ HTTP/1.1" 200 367764
+"GET /knowledge-gaps/ HTTP/1.1" 200 11009
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /topics/ HTTP/1.1" 200 15334
+"GET /dashboard/ HTTP/1.1" 200 367764
+"GET /knowledge-gaps/ HTTP/1.1" 200 11009
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /finetuning-pipeline/ HTTP/1.1" 200 26616
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=26 HTTP/1.1" 200 31915
+"POST /finetuning-pipeline/26/execute/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=26&executing=analyze_knowledge_gaps HTTP/1.1" 200 31953
+"GET /finetuning-pipeline/api/26/status/ HTTP/1.1" 200 995
+"GET /finetuning-pipeline/?pipeline_id=26&executing=analyze_knowledge_gaps HTTP/1.1" 200 32699
+"POST /finetuning-pipeline/26/execute/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=26&executing=retrieve_documents HTTP/1.1" 200 33021
+"GET /finetuning-pipeline/api/26/status/ HTTP/1.1" 200 989
+"GET /finetuning-pipeline/api/26/status/ HTTP/1.1" 200 989
+"GET /finetuning-pipeline/api/26/status/ HTTP/1.1" 200 132049
+"GET /finetuning-pipeline/?pipeline_id=26&executing=retrieve_documents HTTP/1.1" 200 34399
+"POST /finetuning-pipeline/26/execute/generate_qa_pairs/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=26&executing=generate_qa_pairs HTTP/1.1" 200 34720
+"GET /finetuning-pipeline/api/26/status/ HTTP/1.1" 200 132266
+"GET /finetuning-pipeline/?pipeline_id=26&executing=generate_qa_pairs HTTP/1.1" 200 35239
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/qa_generation_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/qa_generation_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/agents/qa_generation_agent.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/gemini_evaluator.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/gemini_evaluator.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/gemini_evaluator.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET /finetuning-pipeline/ HTTP/1.1" 200 26616
+"GET /finetuning-pipeline/ HTTP/1.1" 200 26616
+"GET /finetuning-pipeline/?pipeline_id=26&executing=generate_qa_pairs HTTP/1.1" 200 35239
+"POST /finetuning-pipeline/26/execute/generate_qa_pairs/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=26&executing=generate_qa_pairs HTTP/1.1" 200 35305
+"GET /finetuning-pipeline/api/26/status/ HTTP/1.1" 200 132267
+"GET /finetuning-pipeline/api/26/status/ HTTP/1.1" 200 132267
+"GET /finetuning-pipeline/api/26/status/ HTTP/1.1" 200 132267
+"GET /finetuning-pipeline/api/26/status/ HTTP/1.1" 200 132267
+"GET /finetuning-pipeline/api/26/status/ HTTP/1.1" 200 141024
+"GET /finetuning-pipeline/?pipeline_id=26&executing=generate_qa_pairs HTTP/1.1" 200 46976
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29266
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/views.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/views.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/views.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/views.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/finetuning_pipeline/views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 47193
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3974
+"GET /dashboard/ HTTP/1.1" 200 367764
+"GET /knowledge-gaps/ HTTP/1.1" 200 11009
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29266
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /topics/ HTTP/1.1" 200 15334
+"GET /knowledge-gaps/ HTTP/1.1" 200 11009
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29266
+"GET /dashboard/ HTTP/1.1" 200 367764
+"GET / HTTP/1.1" 200 47193
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3974
+"GET /dashboard/ HTTP/1.1" 200 367764
+"GET /topics/ HTTP/1.1" 200 15334
+"GET /knowledge-gaps/ HTTP/1.1" 200 11009
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29266
+"GET /topics/ HTTP/1.1" 200 15334
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29266
+"GET /topics/ HTTP/1.1" 200 15334
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29266
+"GET / HTTP/1.1" 200 47193
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3974
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29266
+"GET / HTTP/1.1" 200 47193
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3974
+"GET /admin/ HTTP/1.1" 302 0
+"GET /admin/login/?next=/admin/ HTTP/1.1" 200 4181
+"GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2929
+"GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2694
+"GET /static/admin/css/login.css HTTP/1.1" 200 958
+"GET /static/admin/css/responsive.css HTTP/1.1" 200 18533
+"GET /static/admin/js/theme.js HTTP/1.1" 200 1943
+"GET /static/admin/css/base.css HTTP/1.1" 200 21207
+"GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+"GET /dashboard/ HTTP/1.1" 200 367764
+"GET /topics/ HTTP/1.1" 200 15334
+"GET /knowledge-gaps/ HTTP/1.1" 200 11009
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29266
+"GET / HTTP/1.1" 200 47193
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3974
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29266
+"GET / HTTP/1.1" 200 47193
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3974
+"GET /dashboard/ HTTP/1.1" 200 367764
+"GET /topics/ HTTP/1.1" 200 15334
+"GET /knowledge-gaps/ HTTP/1.1" 200 11009
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29296
+"GET /topics/ HTTP/1.1" 200 15334
+"GET /knowledge-gaps/ HTTP/1.1" 200 11009
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29296
+"GET /topics/ HTTP/1.1" 200 15334
+"GET /topics/ HTTP/1.1" 200 15334
+"GET /knowledge-gaps/ HTTP/1.1" 200 11009
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29296
+"GET /topics/ HTTP/1.1" 200 15334
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29296
+"GET / HTTP/1.1" 200 47193
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3974
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29374
+"GET /topics/ HTTP/1.1" 200 15334
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29374
+"GET /topics/ HTTP/1.1" 200 15334
+"GET /dashboard/ HTTP/1.1" 200 367764
+"GET / HTTP/1.1" 200 47193
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3974
+"GET /admin/ HTTP/1.1" 302 0
+"GET /admin/login/?next=/admin/ HTTP/1.1" 200 4181
+"GET /admin/ HTTP/1.1" 302 0
+"GET /admin/login/?next=/admin/ HTTP/1.1" 200 4181
+"GET / HTTP/1.1" 200 47070
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3974
+"GET /dashboard/ HTTP/1.1" 200 367629
+"GET /topics/ HTTP/1.1" 200 15199
+"GET /knowledge-gaps/ HTTP/1.1" 200 10886
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29374
+"GET /topics/ HTTP/1.1" 200 15199
+"GET /dashboard/ HTTP/1.1" 200 367629
+"GET /topics/ HTTP/1.1" 200 15199
+"GET /knowledge-gaps/ HTTP/1.1" 200 10886
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29374
+"GET /topics/ HTTP/1.1" 200 15199
+"GET /topics/ HTTP/1.1" 200 15199
+"GET /dashboard/ HTTP/1.1" 200 367629
+"GET / HTTP/1.1" 200 47070
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3974
+"GET /dashboard/ HTTP/1.1" 200 367629
+"GET /topics/ HTTP/1.1" 200 15199
+"GET /knowledge-gaps/ HTTP/1.1" 200 10886
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29374
+"GET /knowledge-gaps/ HTTP/1.1" 200 10886
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /topics/ HTTP/1.1" 200 15199
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29374
+"GET /topics/ HTTP/1.1" 200 15199
+"GET /dashboard/ HTTP/1.1" 200 367629
+"GET / HTTP/1.1" 200 47070
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3974
+"GET /dashboard/ HTTP/1.1" 200 367629
+"GET /topics/ HTTP/1.1" 200 15199
+"GET /knowledge-gaps/ HTTP/1.1" 200 10886
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29374
+"GET /topics/ HTTP/1.1" 200 15199
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29374
+"GET /topics/ HTTP/1.1" 200 15199
+"GET /dashboard/ HTTP/1.1" 200 367629
+"GET / HTTP/1.1" 200 47070
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3974
+"GET /topics/ HTTP/1.1" 200 15199
+"GET /dashboard/ HTTP/1.1" 200 367629
+"GET /topics/ HTTP/1.1" 200 15199
+"GET /knowledge-gaps/ HTTP/1.1" 200 10886
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29374
+"GET /topics/ HTTP/1.1" 200 15199
+"GET /topics/ HTTP/1.1" 200 15199
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29374
+"GET /topics/ HTTP/1.1" 200 15199
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29374
+"GET /topics/ HTTP/1.1" 200 15199
+"GET /topics/ HTTP/1.1" 200 15199
+"GET /dashboard/ HTTP/1.1" 200 367629
+"GET / HTTP/1.1" 200 47070
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3974
+"GET / HTTP/1.1" 200 47070
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3974
+"GET /dashboard/ HTTP/1.1" 200 367629
+"GET /topics/ HTTP/1.1" 200 15199
+"GET /knowledge-gaps/ HTTP/1.1" 200 10886
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29548
+"GET /knowledge-gaps/ HTTP/1.1" 200 10886
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 10957
+"GET /topics/ HTTP/1.1" 200 15199
+"GET /dashboard/ HTTP/1.1" 200 367629
+"GET / HTTP/1.1" 200 47070
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3974
+"GET /topics/ HTTP/1.1" 200 15199
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29548
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=27 HTTP/1.1" 200 35179
+"POST /finetuning-pipeline/27/execute/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=27&executing=analyze_knowledge_gaps HTTP/1.1" 200 35217
+"GET /finetuning-pipeline/api/27/status/ HTTP/1.1" 200 1390
+"GET /finetuning-pipeline/?pipeline_id=27&executing=analyze_knowledge_gaps HTTP/1.1" 200 35963
+"POST /finetuning-pipeline/27/execute/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=27&executing=retrieve_documents HTTP/1.1" 200 36285
+"GET /finetuning-pipeline/api/27/status/ HTTP/1.1" 200 1384
+"GET /finetuning-pipeline/api/27/status/ HTTP/1.1" 200 1384
+"GET /finetuning-pipeline/api/27/status/ HTTP/1.1" 200 132732
+"GET /finetuning-pipeline/?pipeline_id=27&executing=retrieve_documents HTTP/1.1" 200 37664
+"POST /finetuning-pipeline/27/execute/generate_qa_pairs/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=27&executing=generate_qa_pairs HTTP/1.1" 200 37985
+"GET /finetuning-pipeline/api/27/status/ HTTP/1.1" 200 132729
+"GET /finetuning-pipeline/api/27/status/ HTTP/1.1" 200 132729
+"GET /finetuning-pipeline/api/27/status/ HTTP/1.1" 200 132729
+"GET /finetuning-pipeline/api/27/status/ HTTP/1.1" 200 132729
+"GET /finetuning-pipeline/api/27/status/ HTTP/1.1" 200 142000
+"GET /finetuning-pipeline/?pipeline_id=27&executing=generate_qa_pairs HTTP/1.1" 200 50251
+"GET / HTTP/1.1" 200 47070
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/queries/?limit=10 HTTP/1.1" 200 3974
+"POST /api/submit/ HTTP/1.1" 201 490
+"GET /dashboard/ HTTP/1.1" 200 368124
+"GET /topics/ HTTP/1.1" 200 15199
+"GET /knowledge-gaps/ HTTP/1.1" 200 10886
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 11129
+"GET / HTTP/1.1" 200 47070
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4024
+"GET /finetuning-pipeline/ HTTP/1.1" 200 29548
+"GET /finetuning-pipeline/ HTTP/1.1" 200 30432
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=28 HTTP/1.1" 200 36063
+"POST /finetuning-pipeline/28/execute/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=28&executing=analyze_knowledge_gaps HTTP/1.1" 200 36101
+"GET /finetuning-pipeline/api/28/status/ HTTP/1.1" 200 1377
+"GET /finetuning-pipeline/?pipeline_id=28&executing=analyze_knowledge_gaps HTTP/1.1" 200 36846
+"POST /finetuning-pipeline/28/execute/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=28&executing=retrieve_documents HTTP/1.1" 200 37168
+"GET /finetuning-pipeline/api/28/status/ HTTP/1.1" 200 1371
+"GET /finetuning-pipeline/api/28/status/ HTTP/1.1" 200 1371
+"GET /finetuning-pipeline/api/28/status/ HTTP/1.1" 200 132720
+"GET /finetuning-pipeline/?pipeline_id=28&executing=retrieve_documents HTTP/1.1" 200 38546
+"GET /topics/ HTTP/1.1" 200 15199
+"GET /dashboard/ HTTP/1.1" 200 368124
+"GET / HTTP/1.1" 200 47070
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4024
+"GET /dashboard/ HTTP/1.1" 200 368124
+"GET /topics/ HTTP/1.1" 200 15199
+"GET /dashboard/ HTTP/1.1" 200 368124
+"GET / HTTP/1.1" 200 47070
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4024
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/urls.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /topics/ HTTP/1.1" 200 12981
+Internal Server Error: /api/question-topics/
+"GET /api/question-topics/ HTTP/1.1" 500 315
+Internal Server Error: /api/analyze-question-topics/
+"POST /api/analyze-question-topics/ HTTP/1.1" 500 105
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/models.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/models.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 1682
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/models.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/models.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /topics/ HTTP/1.1" 200 25250
+"GET /api/question-topics/ HTTP/1.1" 200 3908
+"GET /dashboard/ HTTP/1.1" 200 368124
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 26723
+- Broken pipe from ('127.0.0.1', 56606)
+"GET /topics/ HTTP/1.1" 200 25250
+"GET /api/question-topics/ HTTP/1.1" 200 35762
+"GET /dashboard/ HTTP/1.1" 200 368124
+"GET /topics/ HTTP/1.1" 200 25250
+"GET /api/question-topics/ HTTP/1.1" 200 35762
+"GET /dashboard/ HTTP/1.1" 200 368124
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /topics/ HTTP/1.1" 200 25373
+"GET /api/question-topics/ HTTP/1.1" 200 35762
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 11363
+"GET /topics/ HTTP/1.1" 200 25373
+"GET /api/question-topics/ HTTP/1.1" 200 14484
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 11392
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 11395
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 11395
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 11395
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 11396
+/Users/saiakhil/Documents/Thesis/self_learning_llms/knowledge_base/topic_aggregator.py changed, reloading.
+Watching for file changes with StatReloader
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+"GET /topics/ HTTP/1.1" 200 25223
+"GET /api/question-topics/ HTTP/1.1" 200 11472
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+Not Found: /topics/715/
+"GET /topics/715/ HTTP/1.1" 404 6026
+Not Found: /topics/715/
+"GET /topics/715/ HTTP/1.1" 404 6026
+Not Found: /topics/713/
+"GET /topics/713/ HTTP/1.1" 404 6026
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/urls.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+Not Found: /topics/732/
+"GET /topics/732/ HTTP/1.1" 404 6463
+Not Found: /topics/733/
+"GET /topics/733/ HTTP/1.1" 404 6463
+Not Found: /topics/734/
+"GET /topics/734/ HTTP/1.1" 404 6463
+Not Found: /topics/732/
+"GET /topics/732/ HTTP/1.1" 404 6463
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+/Users/saiakhil/Documents/Thesis/self_learning_llms/query_system/views.py changed, reloading.
+Watching for file changes with StatReloader
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+Not Found: /topics/882/
+"GET /topics/882/ HTTP/1.1" 404 6463
+"GET /topics/ HTTP/1.1" 200 29791
+"GET /api/question-topics/ HTTP/1.1" 200 11472
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+Internal Server Error: /api/topics/907/
+"GET /api/topics/907/ HTTP/1.1" 500 52
+Internal Server Error: /api/topics/908/
+"GET /api/topics/908/ HTTP/1.1" 500 52
+Internal Server Error: /api/topics/909/
+"GET /api/topics/909/ HTTP/1.1" 500 52
+Internal Server Error: /api/topics/910/
+"GET /api/topics/910/ HTTP/1.1" 500 52
+Internal Server Error: /api/topics/909/
+"GET /api/topics/909/ HTTP/1.1" 500 52
+"GET /topics/ HTTP/1.1" 200 29791
+"GET /api/question-topics/ HTTP/1.1" 200 37
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+Internal Server Error: /api/topics/932/
+"GET /api/topics/932/ HTTP/1.1" 500 52
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8839
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8846
+Internal Server Error: /api/topics/982/
+"GET /api/topics/982/ HTTP/1.1" 500 52
+"GET /topics/ HTTP/1.1" 200 29791
+"GET /api/question-topics/ HTTP/1.1" 200 11479
+Internal Server Error: /api/topics/982/
+"GET /api/topics/982/ HTTP/1.1" 500 52
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 8864
+Internal Server Error: /api/topics/1008/
+"GET /api/topics/1008/ HTTP/1.1" 500 52
+Internal Server Error: /api/topics/1007/
+"GET /api/topics/1007/ HTTP/1.1" 500 52
+Internal Server Error: /api/topics/1013/
+"GET /api/topics/1013/ HTTP/1.1" 500 52
+"GET / HTTP/1.1" 200 47070
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4024
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 361
+"POST /api/submit/ HTTP/1.1" 201 529
+"GET /topics/ HTTP/1.1" 200 29791
+"GET /api/question-topics/ HTTP/1.1" 200 11497
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 9165
+"GET /dashboard/ HTTP/1.1" 200 369007
+"GET /knowledge-gaps/ HTTP/1.1" 200 10886
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 11129
+"GET /topics/ HTTP/1.1" 200 29791
+"GET /api/question-topics/ HTTP/1.1" 200 11928
+Internal Server Error: /api/topics/1053/
+"GET /api/topics/1053/ HTTP/1.1" 500 52
+"GET /knowledge-gaps/ HTTP/1.1" 200 10886
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 11129
+"GET /knowledge-gaps/ HTTP/1.1" 200 10886
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 11129
+"GET /topics/ HTTP/1.1" 200 29791
+"GET /api/question-topics/ HTTP/1.1" 200 11928
+"GET /dashboard/ HTTP/1.1" 200 369007
+"GET /dashboard/ HTTP/1.1" 200 369007
+Watching for file changes with StatReloader
+"GET /topics/ HTTP/1.1" 200 29791
+"GET /api/question-topics/ HTTP/1.1" 200 11928
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 9165
+Internal Server Error: /api/topics/1058/
+"GET /api/topics/1058/ HTTP/1.1" 500 52
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 47070
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4180
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 6463
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /dashboard/ HTTP/1.1" 200 369007
+"GET /api/model-status/ HTTP/1.1" 200 361
+"GET /topics/ HTTP/1.1" 200 29791
+"GET /api/question-topics/ HTTP/1.1" 200 11928
+"POST /api/analyze-question-topics/ HTTP/1.1" 200 9165
+"GET /dashboard/ HTTP/1.1" 200 369007
+"GET /topics/ HTTP/1.1" 200 29791
+"GET /api/question-topics/ HTTP/1.1" 200 11928
+Internal Server Error: /api/topics/1084/
+"GET /api/topics/1084/ HTTP/1.1" 500 52
+Internal Server Error: /api/topics/1085/
+"GET /api/topics/1085/ HTTP/1.1" 500 52
+Internal Server Error: /api/topics/1086/
+"GET /api/topics/1086/ HTTP/1.1" 500 52
+"GET /knowledge-gaps/ HTTP/1.1" 200 10886
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 11129
+"GET /topics/ HTTP/1.1" 200 29791
+"GET /api/question-topics/ HTTP/1.1" 200 11928
+"GET /knowledge-gaps/ HTTP/1.1" 200 10886
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 11129
+"GET /topics/ HTTP/1.1" 200 29791
+"GET /api/question-topics/ HTTP/1.1" 200 11928
+"GET /finetuning-pipeline/ HTTP/1.1" 200 30432
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=29 HTTP/1.1" 200 36063
+"POST /finetuning-pipeline/29/execute/analyze_knowledge_gaps/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=29&executing=analyze_knowledge_gaps HTTP/1.1" 200 36101
+"GET /finetuning-pipeline/api/29/status/ HTTP/1.1" 200 1389
+"GET /finetuning-pipeline/?pipeline_id=29&executing=analyze_knowledge_gaps HTTP/1.1" 200 36847
+"POST /finetuning-pipeline/29/execute/retrieve_documents/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=29&executing=retrieve_documents HTTP/1.1" 200 37169
+"GET /finetuning-pipeline/api/29/status/ HTTP/1.1" 200 1383
+"GET /finetuning-pipeline/api/29/status/ HTTP/1.1" 200 1383
+"GET /finetuning-pipeline/api/29/status/ HTTP/1.1" 200 1383
+"GET /finetuning-pipeline/api/29/status/ HTTP/1.1" 200 132734
+"GET /finetuning-pipeline/?pipeline_id=29&executing=retrieve_documents HTTP/1.1" 200 38548
+"POST /finetuning-pipeline/29/execute/generate_qa_pairs/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=29&executing=generate_qa_pairs HTTP/1.1" 200 38869
+"GET /finetuning-pipeline/api/29/status/ HTTP/1.1" 200 132731
+"GET /finetuning-pipeline/api/29/status/ HTTP/1.1" 200 132731
+"GET /finetuning-pipeline/api/29/status/ HTTP/1.1" 200 132731
+"GET /finetuning-pipeline/api/29/status/ HTTP/1.1" 200 132731
+"GET /finetuning-pipeline/api/29/status/ HTTP/1.1" 200 142531
+"GET /finetuning-pipeline/?pipeline_id=29&executing=generate_qa_pairs HTTP/1.1" 200 51675
+"POST /finetuning-pipeline/29/execute/finetune_model/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=29&executing=finetune_model HTTP/1.1" 200 51993
+"GET /finetuning-pipeline/api/29/status/ HTTP/1.1" 200 142526
+"GET /finetuning-pipeline/api/29/status/ HTTP/1.1" 200 142526
+"GET /finetuning-pipeline/api/29/status/ HTTP/1.1" 200 143117
+"GET /finetuning-pipeline/?pipeline_id=29&executing=finetune_model HTTP/1.1" 200 52457
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 47070
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4180
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 6463
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /knowledge-gaps/ HTTP/1.1" 200 10886
+"GET /api/knowledge-gaps-topics/ HTTP/1.1" 200 11129
+"GET /finetuning-pipeline/ HTTP/1.1" 200 30432
+"POST /finetuning-pipeline/start/ HTTP/1.1" 302 0
+"GET /finetuning-pipeline/?pipeline_id=30 HTTP/1.1" 200 36064
+"GET / HTTP/1.1" 200 47070
+"GET /api/model-status/ HTTP/1.1" 200 362
+"GET /api/available-models/ HTTP/1.1" 200 767
+"GET /api/queries/?limit=10 HTTP/1.1" 200 4180

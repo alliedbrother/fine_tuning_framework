@@ -1,0 +1,197 @@
+{
+  "metadata": {
+    "pipeline_run_id": 27,
+    "missing_topic": "general knowledge",
+    "source_document": "Chess Textbook.pdf",
+    "document_type": "pdf",
+    "document_relevance_score": 0.5870463848114014,
+    "generation_timestamp": 1761604526,
+    "generation_method": "gemini-2.0-flash-exp",
+    "total_pairs": 20
+  },
+  "qa_pairs": [
+    {
+      "id": 1,
+      "question": "What is the name of the square board used to play chess?",
+      "answer": "The square board used to play chess is called a chessboard. It consists of an 8x8 grid, resulting in 64 squares of alternating light and dark colors.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761604526.02232
+    },
+    {
+      "id": 2,
+      "question": "How should a chessboard be oriented correctly?",
+      "answer": "A chessboard should be oriented so that a white square is always in the corner closest to each player's right-hand side. This is often remembered with the mnemonic \"white on right\".",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761604526.022324
+    },
+    {
+      "id": 3,
+      "question": "What are the vertical columns of squares on a chessboard called?",
+      "answer": "The vertical columns of squares on a chessboard are called \"files\". They are labeled a through h from White's left to right.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761604526.022325
+    },
+    {
+      "id": 4,
+      "question": "What are the horizontal rows of squares on a chessboard called?",
+      "answer": "The horizontal rows of squares on a chessboard are termed \"ranks\". They are numbered 1 through 8 starting from White's side of the board.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761604526.022327
+    },
+    {
+      "id": 5,
+      "question": "What is a 'diagonal' on a chessboard?",
+      "answer": "A 'diagonal' on a chessboard is a straight line of squares of the same color, connecting at the corners. These diagonals are important for piece movement, especially for bishops and the queen.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761604526.0223281
+    },
+    {
+      "id": 6,
+      "question": "How many pieces does each player start with at the beginning of a chess game?",
+      "answer": "At the commencement of a game, each of the two opponents commands an army of 16 pieces. These pieces consist of different types, each with unique movement capabilities.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761604526.022329
+    },
+    {
+      "id": 7,
+      "question": "What colors are the two sets of pieces in chess?",
+      "answer": "The two sets of pieces in chess are light-colored \"White\" pieces and dark-colored \"Black\" pieces. One player manages the White pieces, while the other controls the Black pieces.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761604526.02233
+    },
+    {
+      "id": 8,
+      "question": "Which ranks are the White pieces positioned on at the start of the game?",
+      "answer": "The White pieces are positioned on the first and second ranks at the start of the game. The Black pieces are mirrored on the seventh and eighth ranks.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761604526.0223308
+    },
+    {
+      "id": 9,
+      "question": "What pieces make up each army in chess?",
+      "answer": "Each army in chess consists of a single king, a single queen, two rooks, two bishops, two knights, and eight pawns. These pieces are arranged symmetrically at the start of the game.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761604526.022332
+    },
+    {
+      "id": 10,
+      "question": "Where are the rooks positioned at the beginning of a chess game?",
+      "answer": "At the beginning of a chess game, the rooks occupy the corners of the board. The knights are placed next to the rooks, followed by the bishops, and then the king and queen in the center.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761604526.022333
+    },
+    {
+      "id": 11,
+      "question": "What is a helpful rule for setting up the queens in chess?",
+      "answer": "A helpful rule for setting up the queens is that the queen must always be on a square that matches her color. This means the white queen starts on a white square, and the black queen starts on a black square.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761604526.0223339
+    },
+    {
+      "id": 12,
+      "question": "Where are the pawns positioned at the start of a chess game?",
+      "answer": "The pawns are positioned on the second rank for White and the seventh rank for Black. They are placed one square in front of all the other pieces.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761604526.022336
+    },
+    {
+      "id": 13,
+      "question": "How does a piece capture another piece in chess?",
+      "answer": "A piece captures an opponent's piece by moving to the square occupied by the opponent's piece. The captured piece is then permanently removed from the game.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761604526.022337
+    },
+    {
+      "id": 14,
+      "question": "How does the King move in chess?",
+      "answer": "The king can move a single square in any direction: forwards, backward, sideways, or diagonally. However, the king can never move onto a square that is under attack by an opponent's piece.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761604526.0223382
+    },
+    {
+      "id": 15,
+      "question": "What is the movement capability of the Queen in chess?",
+      "answer": "The queen can move any number of vacant squares in a continuous straight line in any direction: horizontally, vertically, or diagonally. This combines the movement capabilities of the rook and the bishop.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761604526.02234
+    },
+    {
+      "id": 16,
+      "question": "How does the Rook move in chess?",
+      "answer": "The rook moves any number of vacant squares horizontally or vertically, in a continuous straight line. Its movement can be visually recalled as a \"+\" sign.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761604526.022341
+    },
+    {
+      "id": 17,
+      "question": "How does the Bishop move in chess?",
+      "answer": "The bishop moves any number of vacant squares in a continuous straight line diagonally. Because bishops are restricted to squares of a single color, each player has one bishop on the light squares and one on the dark squares.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761604526.022342
+    },
+    {
+      "id": 18,
+      "question": "What is unique about the Knight's movement in chess?",
+      "answer": "The knight has a unique \"L-shaped\" movement, moving two squares in one direction (horizontally or vertically) and then one square at a right angle. Knights are the only pieces capable of jumping over other pieces.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761604526.0223439
+    },
+    {
+      "id": 19,
+      "question": "How do Pawns move and capture in chess?",
+      "answer": "A pawn moves only one square directly forward, but on its very first move, it has the option of moving two squares forward. Pawns capture an enemy piece on either of the two squares diagonally in front of it.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761604526.022345
+    },
+    {
+      "id": 20,
+      "question": "What is the objective of chess?",
+      "answer": "The objective of chess is to \"checkmate\" the opponent's king. A player wins the game by achieving this single, decisive outcome.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761604526.022347
+    }
+  ],
+  "quality_metrics": {
+    "total_pairs": 20
+  }
+}

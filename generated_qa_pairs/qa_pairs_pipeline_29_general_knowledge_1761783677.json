@@ -1,0 +1,197 @@
+{
+  "metadata": {
+    "pipeline_run_id": 29,
+    "missing_topic": "general knowledge",
+    "source_document": "Chess Textbook.pdf",
+    "document_type": "pdf",
+    "document_relevance_score": 0.5870463848114014,
+    "generation_timestamp": 1761783677,
+    "generation_method": "gemini-2.0-flash-exp",
+    "total_pairs": 20
+  },
+  "qa_pairs": [
+    {
+      "id": 1,
+      "question": "What is the name of the square board used to play chess?",
+      "answer": "The square board used to play chess is called a chessboard. It consists of an 8x8 grid, resulting in 64 squares of alternating light and dark colors.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761783677.676109
+    },
+    {
+      "id": 2,
+      "question": "How many pieces does each player start with at the beginning of a chess game?",
+      "answer": "At the commencement of a chess game, each of the two opponents commands an army of 16 pieces. These pieces include a king, a queen, two rooks, two bishops, two knights, and eight pawns.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761783677.6761112
+    },
+    {
+      "id": 3,
+      "question": "What is the primary objective of the game of chess?",
+      "answer": "The objective of chess is to 'checkmate' the opponent's king. A player wins the game by achieving this single, decisive outcome, where the king is under attack and cannot escape capture.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761783677.676112
+    },
+    {
+      "id": 4,
+      "question": "Which player makes the first move in a game of chess?",
+      "answer": "In the game of chess, White always commences the game. Players then alternate turns, moving one piece at a time in an attempt to checkmate the opponent's king.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761783677.676113
+    },
+    {
+      "id": 5,
+      "question": "What does it mean when a king is in 'check'?",
+      "answer": "A king is in 'check' when it is under direct attack by one or more of the opponent's pieces. This means the king is in danger of being captured on the next move if the check is not addressed.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761783677.6761138
+    },
+    {
+      "id": 6,
+      "question": "What are the three ways to escape a check?",
+      "answer": "There are three possible ways to escape check: move the king to an adjacent square that is not under attack, block the attacking piece by placing a piece between the king and the attacker, or capture the attacking piece.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761783677.676115
+    },
+    {
+      "id": 7,
+      "question": "What happens to a captured piece in chess?",
+      "answer": "When a piece is captured in chess, it is permanently removed from the game. The capturing piece replaces the captured piece on its square, eliminating the captured piece's influence on the board.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761783677.676116
+    },
+    {
+      "id": 8,
+      "question": "Which piece is considered the most powerful in chess and why?",
+      "answer": "The queen is considered the most potent piece on the board. This is because she combines the movement capabilities of both the rook and the bishop, allowing her to move any number of vacant squares horizontally, vertically, or diagonally.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761783677.676117
+    },
+    {
+      "id": 9,
+      "question": "How does a rook move in chess?",
+      "answer": "The rook moves any number of vacant squares horizontally or vertically in a continuous straight line. Its movement can be visually recalled as a '+' sign, making it a powerful piece in open positions.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761783677.676118
+    },
+    {
+      "id": 10,
+      "question": "How does a bishop move in chess?",
+      "answer": "The bishop moves any number of vacant squares in a continuous straight line diagonally. Because bishops are restricted to squares of a single color, each player has one bishop on the light squares and one on the dark squares.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761783677.676119
+    },
+    {
+      "id": 11,
+      "question": "What is unique about the knight's movement in chess?",
+      "answer": "The knight has a unique 'L-shaped' movement, moving two squares in one direction (horizontally or vertically) and then one square at a right angle. Knights are also the only pieces capable of jumping over other pieces.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761783677.67612
+    },
+    {
+      "id": 12,
+      "question": "How do pawns move and capture in chess?",
+      "answer": "A pawn moves only one square directly forward, but on its very first move, it has the option of moving two squares forward. Pawns capture an enemy piece on either of the two squares diagonally in front of it, and they can never move backward.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761783677.676121
+    },
+    {
+      "id": 13,
+      "question": "What is the significance of the 'white on right' mnemonic in chess?",
+      "answer": "The 'white on right' mnemonic refers to the correct orientation of the chessboard. The board is precisely oriented so that a white square is always in the corner closest to each player's right-hand side.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761783677.6761222
+    },
+    {
+      "id": 14,
+      "question": "What are 'files' and 'ranks' on a chessboard?",
+      "answer": "The vertical columns of squares on a chessboard are designated as 'files' and are labeled a through h from White's left to right. The horizontal rows are termed 'ranks' and are numbered 1 through 8 starting from White's side of the board.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761783677.676123
+    },
+    {
+      "id": 15,
+      "question": "What is a 'diagonal' on a chessboard?",
+      "answer": "A 'diagonal' on a chessboard is a straight line of squares of the same color, connecting at the corners. Bishops move along diagonals, making them powerful on open boards.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761783677.6761239
+    },
+    {
+      "id": 16,
+      "question": "Why is the coordinate system important on a chessboard?",
+      "answer": "The coordinate system on a chessboard provides a unique identification for every square on the board. This is crucial for recording moves and analyzing positions during and after a game.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761783677.6761239
+    },
+    {
+      "id": 17,
+      "question": "Where are the white pieces positioned at the start of a chess game?",
+      "answer": "The White pieces are positioned on the first and second ranks at the start of a chess game. The Black pieces are mirrored on the seventh and eighth ranks, creating a symmetrical setup.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761783677.6761248
+    },
+    {
+      "id": 18,
+      "question": "How are the rooks, knights, and bishops arranged at the beginning of a chess game?",
+      "answer": "At the beginning of a chess game, the rooks occupy the corners of the board, followed by the knights, then the bishops. The king and queen are then placed in the center, with the queen on a square that matches her color.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761783677.676126
+    },
+    {
+      "id": 19,
+      "question": "What is the approximate point value of a rook in chess?",
+      "answer": "The approximate point value of a rook in chess is 5 points. This value serves as a guide for material exchanges during a game, helping players assess the relative worth of different pieces.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761783677.676127
+    },
+    {
+      "id": 20,
+      "question": "Why is the king's value considered infinite in chess?",
+      "answer": "The king's value is considered infinite because its loss signifies the end of the game. The king itself cannot be captured, and protecting it is the paramount objective of each player.",
+      "missing_topic": "general knowledge",
+      "source_document": "Chess Textbook.pdf",
+      "generated_by": "gemini-2.0-flash-exp",
+      "timestamp": 1761783677.676128
+    }
+  ],
+  "quality_metrics": {
+    "total_pairs": 20
+  }
+}
