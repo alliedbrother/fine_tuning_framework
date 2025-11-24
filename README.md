@@ -1166,17 +1166,16 @@ If you use this system in research, please cite:
 ```bibtex
 @software{self_learning_llm,
   title={Self-Learning LLM System},
-  author={Your Name},
+  author={Sai Akhil Kogilathota},
   year={2025},
-  url={https://github.com/yourusername/self-learning-llm}
+  url={https://github.com/alliedbrother/self-learning-llm}
 }
 ```
 
 ### Contact
 
 - Issues: GitHub Issues
-- Email: your.email@example.com
-- Documentation: [Link to docs]
+- Email: saiakhikogilathota@gmail.com
 
 ---
 
